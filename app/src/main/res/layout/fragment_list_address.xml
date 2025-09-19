@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:weightSum="2">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_height="wrap_content">
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:padding="@dimen/_10sdp"
+                android:elevation="@dimen/_100sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginLeft="@dimen/_13sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                app:cardCornerRadius="@dimen/_5sdp"
+                app:cardElevation="@dimen/_5sdp"
+                app:cardUseCompatPadding="true"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:id="@+id/img_exit"
+                    android:layout_width="@dimen/_35sdp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:padding="@dimen/_5sdp"
+                    app:srcCompat="@drawable/ic_baseline_arrow_back_24" />
+
+            </androidx.cardview.widget.CardView>
+            <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                android:layout_width="match_parent"
+                android:text="@string/my_address"
+                android:textSize="@dimen/_20ssp"
+                android:gravity="start|center"
+                android:textColor="@color/black"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:layout_marginBottom="@dimen/_15sdp"
+                android:layout_height="match_parent"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/add_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="@dimen/_10sdp"
+            android:layout_marginLeft="@dimen/_20sdp"
+            android:layout_marginRight="@dimen/_20sdp"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+
+            <TableLayout
+                android:id="@+id/ll_home"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TableRow>
+                    <ImageView
+                        android:layout_width="@dimen/_23sdp"
+                        android:padding="@dimen/_2sdp"
+                        android:layout_gravity="center"
+                        android:layout_height="@dimen/_50sdp"
+                        app:srcCompat="@drawable/ic_home" />
+                    <ImageView
+                        android:visibility="gone"
+                        android:layout_width="@dimen/_20sdp"
+                        app:tint="@color/colorGreyLite"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ic_home" />
+
+                    <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                        android:id="@+id/add_home"
+                        style="@style/NTRegularTextAppearance"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center|left"
+                        android:layout_marginLeft="@dimen/_15sdp"
+                        android:layout_weight="1"
+                        android:gravity="center|left"
+                        android:text="@string/frg_act_add_home"
+                        android:visibility="visible" />
+
+                    <TableLayout
+                        android:id="@+id/ll_add_home"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_80sdp"
+                        android:layout_marginLeft="@dimen/_10sdp"
+                        android:layout_weight="3"
+                        android:visibility="gone">
+
+                        <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                            android:id="@+id/home_little"
+                            android:layout_weight="1"
+                            style="@style/NTRegularTextAppearance"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:paddingLeft="@dimen/_2sdp"
+                            android:layout_gravity="center|left"
+                            android:gravity="center|left"
+                            android:text="@string/add_home" />
+
+                        <com.eviort.cabeuser.NTCustomView.NTTextView
+                            android:id="@+id/home_txt_address"
+                            style="@style/NTRegularTextAppearance"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:singleLine="true"
+                            android:paddingLeft="@dimen/_2sdp"
+                            android:layout_weight="1"
+                            android:textColor="@color/colorGreyDark" />
+                        <com.eviort.cabeuser.NTCustomView.NTTextView
+                            android:id="@+id/home_delete"
+                            android:layout_weight="1"
+                            android:gravity="start|center"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:textColor="@color/colorGreyDark"
+                            android:drawableLeft="@drawable/ic_baseline_delete_forever_24"
+                            android:text="@string/delete" />
+                    </TableLayout>
+
+
+                    <ImageView
+                        android:padding="@dimen/_4sdp"
+                        android:layout_width="@dimen/_20sdp"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ic_baseline_arrow_forward_ios_10" />
+
+                </TableRow>
+
+            </TableLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:background="@color/cancel_ride_color" />
+
+            <TableLayout
+                android:id="@+id/ll_work"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+             >
+
+                <TableRow>
+                    <ImageView
+                        android:layout_width="@dimen/_23sdp"
+                        android:padding="@dimen/_2sdp"
+                        android:layout_gravity="center"
+                        android:layout_height="match_parent"
+                        app:srcCompat="@drawable/ic_work" />
+                    <ImageView
+                        android:visibility="gone"
+                        android:layout_width="@dimen/_20sdp"
+                        app:tint="@color/colorGreyLite"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ic_work" />
+
+                    <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                        android:id="@+id/add_work"
+                        style="@style/NTRegularTextAppearance"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_50sdp"
+                        android:layout_gravity="center|left"
+                        android:layout_marginLeft="@dimen/_15sdp"
+                        android:layout_weight="1"
+                        android:gravity="center|left"
+                        android:text="@string/frg_act_add_work"
+                        android:visibility="visible" />
+
+                    <TableLayout
+                        android:id="@+id/ll_add_work"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_80sdp"
+                        android:layout_marginLeft="@dimen/_10sdp"
+                        android:layout_weight="3"
+                        android:visibility="gone">
+
+                        <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                            android:id="@+id/work_little"
+                            style="@style/NTRegularTextAppearance"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:layout_weight="1"
+                            android:paddingLeft="@dimen/_2sdp"
+                            android:layout_gravity="center|left"
+                            android:gravity="center|left"
+                            android:text="@string/add_work" />
+
+                        <com.eviort.cabeuser.NTCustomView.NTTextView
+                            android:id="@+id/work_txt_address"
+                            style="@style/NTRegularTextAppearance"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:paddingLeft="@dimen/_2sdp"
+android:layout_weight="1"
+                            android:singleLine="true"
+                            android:textColor="@color/colorGreyDark" />
+                        <com.eviort.cabeuser.NTCustomView.NTTextView
+                            android:id="@+id/work_delete"
+                            android:layout_weight="1"
+                            android:gravity="start|center"
+                            android:layout_width="match_parent"
+                            android:layout_height="0dp"
+                            android:textColor="@color/colorGreyDark"
+                            android:drawableLeft="@drawable/ic_baseline_delete_forever_24"
+
+                            android:text="@string/delete" />
+                    </TableLayout>
+                    <ImageView
+                        android:layout_width="@dimen/_20sdp"
+                        android:padding="@dimen/_4sdp"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ic_baseline_arrow_forward_ios_10" />
+                </TableRow>
+
+            </TableLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@color/cancel_ride_color" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/ll_location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"
+           android:layout_marginLeft="@dimen/_20sdp"
+            android:layout_marginRight="@dimen/_20sdp"
+            android:gravity="center">
+
+            <pl.droidsonroids.gif.GifImageView
+                android:layout_width="@dimen/_25sdp"
+                android:layout_height="@dimen/_25sdp"
+                android:src="@drawable/pin_jump" />
+
+            <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                android:id="@+id/txtPickLocation"
+                style="@style/NTRegularTextAppearance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:gravity="center|start"
+                android:padding="@dimen/_5sdp"
+                android:text="@string/pin_location"
+                android:textColor="@color/colorPrimaryLight"
+                android:visibility="visible" />
+        </LinearLayout>
+        <FrameLayout
+            android:id="@+id/mapLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <fragment
+                    android:id="@+id/provider_map"
+                    android:name="com.google.android.gms.maps.SupportMapFragment"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </LinearLayout>
+
+            <RelativeLayout
+                android:id="@+id/rtlStaticMarker"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="visible">
+
+                <ImageView
+                    android:id="@+id/centre_dummy_image"
+                    android:layout_width="3dp"
+                    android:layout_height="10dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_centerVertical="true" />
+
+                <ImageView
+                    android:id="@+id/imgDestination"
+                    android:layout_width="@dimen/_40sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_above="@+id/centre_dummy_image"
+                    android:layout_centerHorizontal="true"
+                    android:src="@drawable/marker"
+                    android:visibility="visible" />
+
+
+                <com.eviort.cabeuser.NTCustomView.NTButton
+                    android:id="@+id/btnDone"
+                    style="@style/NTButtonStylePrimary"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_alignParentBottom="true"
+                    android:layout_gravity="bottom"
+                    android:layout_marginLeft="@dimen/_20sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_marginRight="@dimen/_20sdp"
+                    android:layout_marginBottom="@dimen/_10sdp"
+                    android:text="@string/done"
+                    android:visibility="visible" />
+            </RelativeLayout>
+        </FrameLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

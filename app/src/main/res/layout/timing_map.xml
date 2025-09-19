@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/LinearLayoutOfList"
+    android:layout_width="wrap_content"
+    android:padding="@dimen/_2sdp"
+    android:background="@drawable/rounded_button_location"
+    android:layout_height="@dimen/_50sdp"
+    android:orientation="vertical"
+    >
+    <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+        android:layout_width="wrap_content"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:layout_marginLeft="@dimen/_7sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:textSize="@dimen/_14sdp"
+        android:text="@string/pick_up_location"
+        android:layout_height="wrap_content">
+
+    </com.eviort.cabeuser.NTCustomView.NTBoldTextView>
+
+    <com.eviort.cabeuser.NTCustomView.NTTextView
+        android:id="@+id/txt_minutes"
+        android:layout_width="@dimen/_55sdp"
+        android:layout_height="@dimen/_25sdp"
+        android:layout_gravity="center"
+        android:layout_marginLeft="@dimen/_3sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:gravity="center"
+        android:text="3H 46MIN"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_7sdp" />
+
+</RelativeLayout>

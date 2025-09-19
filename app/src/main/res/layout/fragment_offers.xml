@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".NTFragment.FragmentOffers">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_height="wrap_content">
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:padding="@dimen/_10sdp"
+            android:elevation="@dimen/_100sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:layout_marginLeft="@dimen/_13sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            app:cardCornerRadius="@dimen/_5sdp"
+            app:cardElevation="@dimen/_5sdp"
+            app:cardUseCompatPadding="true"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/frg_offer_backArrow"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:padding="@dimen/_5sdp"
+                app:srcCompat="@drawable/ic_baseline_arrow_back_24" />
+
+        </androidx.cardview.widget.CardView>
+        <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+            android:layout_width="match_parent"
+            android:text="@string/promo_code"
+            android:textSize="@dimen/_20ssp"
+            android:gravity="start|center"
+            style="@style/NTExtraLargeTextAppearance"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginBottom="@dimen/_15sdp"
+            android:layout_height="match_parent">
+
+        </com.eviort.cabeuser.NTCustomView.NTBoldTextView>
+    </LinearLayout>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/frg_offers_recycleView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    </androidx.recyclerview.widget.RecyclerView>
+
+    <LinearLayout
+        android:id="@+id/ll_errorLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:orientation="vertical">
+
+        <include layout="@layout/layout_error"/>
+        <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="-100dp"
+            android:textSize="@dimen/_15ssp"
+            android:gravity="center"
+            style="@style/NTExtraLargeTextAppearance"
+            android:text="@string/show_No_promocode"
+            android:id="@+id/show_No_promocode"
+            />
+    </LinearLayout>
+
+</LinearLayout>

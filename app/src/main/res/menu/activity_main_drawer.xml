@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_trips"
+            android:title="@string/action_trips"
+            android:icon="@drawable/pro_yourtrips"/>
+
+        <item
+            android:id="@+id/nav_offers"
+            android:title="@string/action_promocode"
+            android:icon="@drawable/pro_promocode"/>
+        <item
+            android:id="@+id/nav_payment"
+            android:title="@string/action_payment"
+            android:icon="@drawable/pro_payment"/>
+
+        <item
+            android:id="@+id/nav_wallet"
+            android:title="@string/action_wallet"
+            android:icon="@drawable/pro_wallet"/>
+        <item
+            android:id="@+id/nav_emergency"
+            android:title="@string/action_emergency_contact"
+            android:icon="@drawable/pro_emergency"/>
+
+
+        <item
+            android:id="@+id/nav_emergency_contact"
+            android:title="@string/action_emergency_contact"
+            android:visible="false"
+            android:icon="@drawable/pro_emergency"/>
+
+        <item
+            android:id="@+id/nav_about"
+            android:title="@string/action_settings_item"
+            android:icon="@drawable/pro_settings"/>
+        <item
+            android:id="@+id/nav_langauage"
+            android:title="@string/action_language"
+            android:icon="@drawable/pro_language"/>
+        <item
+            android:id="@+id/nav_refer_earn"
+            android:title="@string/action_refer_earn"
+            android:icon="@drawable/pro_refer"/>
+        <item
+            android:id="@+id/nav_favorite_address"
+            android:title="@string/action_favorite"
+            android:icon="@drawable/pro_favadd"/>
+        <item
+            android:id="@+id/nav_notification"
+            android:title="@string/action_notification"
+            android:icon="@drawable/pro_notification"/>
+        <item
+            android:id="@+id/nav_logout"
+            android:title="@string/action_logout"
+            android:icon="@drawable/ic_profile_logout"/>
+
+    </group>
+</menu>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent"
+    android:layout_height="@dimen/_45sdp"
+    android:orientation="horizontal"
+    android:id="@+id/rootView"
+     android:gravity="center"
+    android:padding="@dimen/_10sdp"
+    android:paddingLeft="@dimen/_10sdp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@+id/navIcon"
+        android:src="@drawable/username_ic"
+        android:layout_width="@dimen/_18sdp"
+        android:layout_height="@dimen/_18sdp">
+    </ImageView>
+<com.eviort.cabeuser.NTCustomView.NTTextView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:textSize="@dimen/_13sdp"
+    android:id="@+id/navTitle"
+    android:layout_marginLeft="@dimen/_14sdp"
+    android:gravity="start|center"
+    android:text="@string/action_settings"
+    android:textColor="@color/black">
+
+</com.eviort.cabeuser.NTCustomView.NTTextView>
+</LinearLayout>

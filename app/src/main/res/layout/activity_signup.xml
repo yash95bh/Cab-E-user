@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/white"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/lnrTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_13sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:elevation="@dimen/_100sdp"
+                android:padding="@dimen/_10sdp"
+                app:cardCornerRadius="@dimen/_5sdp"
+                app:cardElevation="@dimen/_5sdp"
+                app:cardUseCompatPadding="true">
+
+                <ImageView
+                    android:id="@+id/imgBack"
+                    android:layout_width="@dimen/_35sdp"
+                    android:layout_height="@dimen/_35sdp"
+                    android:padding="@dimen/_5sdp"
+                    app:srcCompat="@drawable/ic_baseline_arrow_back_24" />
+
+            </androidx.cardview.widget.CardView>
+
+            <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                style="@style/NTExtraLargeTextAppearance"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:layout_marginBottom="@dimen/_15sdp"
+                android:gravity="start|center"
+                android:text="@string/signup"
+                android:textSize="@dimen/_20ssp">
+
+            </com.eviort.cabeuser.NTCustomView.NTBoldTextView>
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:id="@+id/ll_signup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingLeft="@dimen/_10sdp"
+                android:paddingRight="@dimen/_10sdp">
+
+                <com.eviort.cabeuser.NTCustomView.NTCircularImageView
+                    android:id="@+id/progile_img"
+                    android:layout_width="@dimen/_80sdp"
+                    android:layout_height="@dimen/_80sdp"
+                    android:clickable="true"
+                    android:elevation="5dp"
+                    android:focusable="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_driver"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_10sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:orientation="vertical">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_45sdp"
+                        android:background="@drawable/border_stroke_gray"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_3sdp"
+                        android:weightSum="3">
+
+
+                        <ImageView
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_25sdp"
+                            android:layout_gravity="center"
+                            android:layout_weight="0.3"
+                            android:padding="@dimen/_5sdp"
+                            app:srcCompat="@drawable/ic_name" />
+
+                        <com.eviort.cabeuser.NTCustomView.NTEditText
+                            android:id="@+id/signup_user_firstname"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_weight="1.35"
+                            android:background="#00000000"
+                            android:hint="@string/first_name"
+                            android:inputType="text"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/colorGrey"
+                            android:textSize="@dimen/_12sdp" />
+
+                        <com.eviort.cabeuser.NTCustomView.NTEditText
+                            android:id="@+id/signup_user_lastname"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_weight="1.35"
+                            android:background="#00000000"
+                            android:hint="@string/last_name"
+                            android:inputType="text"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/colorGrey"
+                            android:textSize="@dimen/_12sdp" />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_45sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:background="@drawable/border_stroke_gray"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_3sdp"
+                        android:weightSum="3">
+
+
+                        <ImageView
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_25sdp"
+                            android:layout_gravity="center"
+                            android:layout_weight="0.3"
+                            android:padding="@dimen/_5sdp"
+                            app:srcCompat="@drawable/ic_mail" />
+
+                        <com.eviort.cabeuser.NTCustomView.NTEditText
+                            android:id="@+id/signup_mail"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_weight="2.7"
+                            android:background="#00000000"
+                            android:digits="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz1234567890.@"
+                            android:hint="@string/email_id"
+                            android:inputType="textFilter"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/colorGrey"
+                            android:textSize="@dimen/_12sdp" />
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_45sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:background="@drawable/border_stroke_gray"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_3sdp"
+                        android:weightSum="3">
+
+                        <com.hbb20.CountryCodePicker
+                            android:id="@+id/dial_code"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:textColor="@color/black"
+                            app:ccp_arrowSize="@dimen/_12sdp"
+                            app:ccp_defaultPhoneCode="677"
+                            app:ccp_showNameCode="false"
+                            app:ccp_showPhoneCode="true"
+                            app:ccp_textSize="@dimen/_12sdp" />
+
+                        <com.eviort.cabeuser.NTCustomView.NTEditText
+                            android:id="@+id/signup_phone"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_weight="2.2"
+                            android:background="#00000000"
+                            android:digits="0123456789"
+                            android:hint="@string/mobile_no"
+                            android:inputType="phone"
+                            android:maxLength="10"
+                            android:paddingLeft="@dimen/_2sdp"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/colorGrey"
+                            android:textSize="@dimen/_12sdp" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_45sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:background="@drawable/border_stroke_gray"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_3sdp"
+                        android:visibility="gone"
+                        android:weightSum="3">
+
+
+                        <ImageView
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_25sdp"
+                            android:layout_gravity="center"
+                            android:layout_weight="0.3"
+                            android:padding="@dimen/_5sdp"
+                            app:srcCompat="@drawable/password_ic" />
+
+                        <com.eviort.cabeuser.NTCustomView.NTEditText
+                            android:id="@+id/signup_password"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="2.4"
+                            android:background="#00000000"
+                            android:fontFamily="@font/opensregular"
+                            android:hint="@string/password"
+                            android:inputType="textPassword"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/colorGrey"
+                            android:textSize="@dimen/_12sdp" />
+
+                        <ImageView
+                            android:id="@+id/show_hide_signin_passowrd"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_25sdp"
+                            android:layout_gravity="center"
+
+                            android:layout_weight="0.3"
+                            android:padding="@dimen/_5sdp"
+                            app:srcCompat="@drawable/ic_eye_icon_hide" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_45sdp"
+                        android:layout_marginTop="@dimen/_12sdp"
+                        android:background="@drawable/border_stroke_gray"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/_3sdp"
+                        android:visibility="gone"
+                        android:weightSum="3">
+
+
+                        <ImageView
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_25sdp"
+                            android:layout_gravity="center"
+                            android:layout_weight="0.3"
+                            android:padding="@dimen/_5sdp"
+                            app:srcCompat="@drawable/password_ic" />
+
+                        <com.eviort.cabeuser.NTCustomView.NTEditText
+                            android:id="@+id/signup_confirm_password"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginLeft="@dimen/_2sdp"
+                            android:layout_weight="2.4"
+                            android:background="#00000000"
+                            android:fontFamily="@font/opensregular"
+                            android:hint="@string/confirm_password"
+                            android:inputType="textPassword"
+                            android:textColor="@color/black"
+                            android:textColorHint="@color/colorGrey"
+                            android:textSize="@dimen/_12sdp" />
+
+                        <ImageView
+                            android:id="@+id/show_hide_confirm_passowrd"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/_25sdp"
+                            android:layout_gravity="center"
+
+                            android:layout_weight="0.3"
+                            android:padding="@dimen/_5sdp"
+                            app:srcCompat="@drawable/ic_eye_icon_hide" />
+
+                    </LinearLayout>
+
+
+                    <!--                <LinearLayout-->
+                    <!--                    android:layout_width="match_parent"-->
+                    <!--                    android:layout_height="@dimen/_45sdp"-->
+                    <!--                    android:orientation="horizontal"-->
+                    <!--                    android:padding="@dimen/_3sdp"-->
+                    <!--                    android:layout_marginTop="@dimen/_12sdp"-->
+                    <!--                    android:weightSum="3"-->
+                    <!--                    android:background="@drawable/border_stroke_gray">-->
+
+
+                    <!--                    <ImageView-->
+                    <!--                        android:layout_width="0dp"-->
+                    <!--                        android:layout_weight="0.3"-->
+                    <!--                        android:padding="@dimen/_5sdp"-->
+                    <!--                        android:layout_height="@dimen/_25sdp"-->
+                    <!--                        android:layout_gravity="center"-->
+                    <!--                        app:srcCompat="@drawable/pro_refer" />-->
+                    <!--                    <com.eviort.cabeuser.NTCustomView.NTEditText-->
+                    <!--                        android:id="@+id/signup_refer_code"-->
+                    <!--                        android:layout_width="0dp"-->
+                    <!--                        android:layout_height="match_parent"-->
+                    <!--                        android:background="#00000000"-->
+                    <!--                        android:hint="@string/ref_code"-->
+                    <!--                        android:layout_marginLeft="@dimen/_2sdp"-->
+                    <!--                        android:layout_weight="2.7"-->
+                    <!--                        android:inputType="text"-->
+                    <!--                        android:textColor="@color/black"-->
+                    <!--                        android:textColorHint="@color/colorGrey"-->
+                    <!--                        android:textSize="@dimen/_12sdp" />-->
+
+                    <!--                </LinearLayout>-->
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ll_agree"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="@dimen/_10sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <CheckBox
+                        android:id="@+id/chk_terms"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/text_color_link"
+                        android:text="@string/i_agree"
+                        android:textAllCaps="false"
+                        android:textSize="@dimen/_12sdp" />
+
+                    <com.eviort.cabeuser.NTCustomView.NTTextView
+                        android:id="@+id/i_agree"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/terms_ser"
+                        android:textSize="@dimen/_14sdp"
+                        android:visibility="gone" />
+
+                    <com.eviort.cabeuser.NTCustomView.NTButton
+                        android:id="@+id/btn_terms"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/_2sdp"
+                        android:background="@null"
+                        android:text="@string/terms_"
+                        android:textAllCaps="false"
+                        android:textColor="@color/text_color_link"
+                        android:textSize="@dimen/_11sdp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:layout_marginRight="@dimen/_10sdp"
+        android:layout_marginBottom="@dimen/_20sdp">
+
+        <com.eviort.cabeuser.NTCustomView.NTButton
+            android:id="@+id/tv_signUp"
+            style="@style/NTButtonStylePrimaryBlack"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_15sdp"
+            android:layout_marginRight="@dimen/_15sdp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:padding="@dimen/_10sdp"
+            android:text="@string/next"
+            android:textAllCaps="false"
+            android:textSize="@dimen/_17sdp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</RelativeLayout>

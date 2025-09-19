@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@color/bg_view"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="6"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <pl.droidsonroids.gif.GifImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/error_image"
+                android:layout_gravity="center"
+                android:src="@drawable/no_internet" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="4"
+            android:gravity="center"
+            android:orientation="vertical">
+
+
+            <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/error_title"
+                android:layout_marginTop="@dimen/_10sdp"
+                style="@style/NTExtraLargeTextAppearance"
+                android:gravity="center"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/error_description"
+                android:layout_marginTop="@dimen/_10sdp"
+                style="@style/NTRegularTextAppearance"
+                android:gravity="center"
+                android:lineSpacingMultiplier="1.5">
+
+            </com.eviort.cabeuser.NTCustomView.NTTextView>
+
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:id="@+id/tap_to_location_enable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:visibility="gone"
+                android:text="@string/tap_to_loc"
+                android:padding="@dimen/_5sdp"
+                android:textColor="@color/theme_secondary"
+                android:textSize="@dimen/regular_font"/>
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+
+                android:id="@+id/tap_to_network_enable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:visibility="gone"
+                android:text="@string/tap_to_network"
+                android:padding="@dimen/_5sdp"
+                android:textColor="@color/theme_secondary"
+                android:textSize="@dimen/regular_font"/>
+
+
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

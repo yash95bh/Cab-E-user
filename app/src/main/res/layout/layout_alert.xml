@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_5sdp"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/ll_wot_bg">
+
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:id="@+id/tv_alert_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/_5sdp"
+                style="@style/NTExtraLargeTextAppearance"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:id="@+id/tv_alert_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/_5sdp"
+                style="@style/NTRegularTextAppearance"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:id="@+id/tv_alert_noBtn"
+                style="@style/NTExtraLargeTextAppearanceWhite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_left_bottom_rounded"
+                android:gravity="center" />
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:id="@+id/tv_alert_okBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                style="@style/NTExtraLargeTextAppearanceWhite"
+                android:background="@drawable/bg_right_bottom_rounded"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

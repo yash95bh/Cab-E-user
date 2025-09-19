@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:gravity="center"
+    android:orientation="vertical">
+
+
+    <RelativeLayout
+        android:id="@+id/lnrWaiting"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:layout_toEndOf="@+id/shadowBack"
+        android:orientation="vertical"
+       >
+
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:foreground="@color/transparent">
+
+            <pl.droidsonroids.gif.GifImageView
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_150sdp"
+                android:layout_gravity="center"
+                android:src="@drawable/location_waves" />
+
+        </FrameLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl_finding_driver"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_230sdp"
+            android:layout_alignParentBottom="true"
+            android:background="@color/text_color_white">
+
+            <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                android:id="@+id/lblNoMatch"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:gravity="center"
+                android:text="@string/looking_for_ride"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_15sdp"
+                android:visibility="visible" />
+            <ProgressBar
+                android:layout_below="@id/lblNoMatch"
+                android:id="@+id/view"
+                android:indeterminateTint="@color/bt_blue"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_10sdp"
+                android:indeterminate="true" />
+            <ImageView
+                android:id="@+id/ic_driver_image"
+
+                android:layout_centerHorizontal="true"
+                android:layout_centerInParent="true"
+                android:layout_width="@dimen/_100sdp"
+                android:src="@drawable/relax"
+                android:layout_height="@dimen/_100sdp">
+
+            </ImageView>
+
+            <com.eviort.cabeuser.NTCustomView.NTButton
+                android:id="@+id/btnCancelRide"
+                style="@style/NTButtonStylePrimaryBlack"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:layout_marginRight="@dimen/_20sdp"
+                android:layout_marginBottom="@dimen/_20sdp"
+                android:text="@string/cancel_ride"
+                android:textSize="@dimen/_17sdp"
+                android:visibility="visible" />
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</LinearLayout>

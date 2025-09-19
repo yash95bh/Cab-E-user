@@ -1,0 +1,912 @@
+<?xml version="1.0" encoding="utf-8"?><!DOCTYPE resources [<!ENTITY appName "Cab-E User"><!ENTITY Provider "Driver"><!ENTITY provider "driver"><!ENTITY Service "Ride"><!ENTITY service "ride">]>
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Cab-E User</string>
+
+    <!--Activity Begin-->
+    <string name="signin">Sign In</string>
+    <string name="loged_in_Succuess">Sign In Successfully!</string>
+    <string name="one_time_password" translatable="false">ONE TIME PASSWORD</string>
+    <string name="otp_text" translatable="false">Kindly Enter the 6 digit code received on your mobile</string>
+    <string name="signup">Sign Up</string>
+    <string name="skip"><u>Skip Now</u></string>
+    <string name="corporate">Corporate</string>
+    <string name="app_title">Pikap User</string>
+    <string name="buy_button" translatable="false">Buy</string>
+    <string name="description" translatable="false">Instantly gain special powers when ordering a super cookie</string>
+    <string name="lauren_nobel" translatable="false">Lauren Nobel</string>
+    <string name="merchant_id_not_set_message" translatable="false"><![CDATA[To request a Google Pay nonce, replace <b>ConfigHelper.GOOGLE_PAY_MERCHANT_ID</b> with your Google Pay Merchant ID.]]></string>
+    <string name="merchant_id_not_set_title" translatable="false">Missing Google Pay Merchant ID</string>
+    <string name="missing_application_id_message" translatable="false"><![CDATA[Please update <b>sqip.SQUARE_APPLICATION_ID</b> in <b>AndroidManifest.xml</b> if you want to be able to create a nonce.]]></string>
+    <string name="missing_application_id_title" translatable="false">Missing Square Application ID</string>
+    <string name="network_failure_title" translatable="false">Network Error</string>
+    <string name="network_failure" translatable="false">There was an error processing the payment, please check your network connection.</string>
+    <string name="pay_button" translatable="false">Pay 🍪</string>
+    <string name="pay_with_card" translatable="false">Pay with card</string>
+    <string name="place_your_order" translatable="false">Place your order</string>
+    <string name="price" translatable="false">$1.00</string>
+    <string name="refund_helper_text" translatable="false">You can refund this transaction through your Square dashboard, go to squareup.com/dashboard.</string>
+
+    <string name="server_host_not_set_message" translatable="false"><![CDATA[Check logcat <b>Info</b> messages for a CURL command to charge the nonce, or replace <b>ConfigHelper.CHARGE_SERVER_HOST</b> with your server host.]]></string>
+    <string name="server_host_not_set_title" translatable="false">Nonce generated but not charged</string>
+    <string name="ship_to" translatable="false">Ship to</string>
+    <string name="successful_order_message" translatable="false">Go to your Square dashboard to see this order reflected in the sales tab.</string>
+    <string name="successful_order_title" translatable="false">Your order was successful</string>
+    <string name="super_cookie" translatable="false">Super Cookie</string>
+
+    <string name="unsuccessful_order" translatable="false">Your order was not successful</string>
+    <!--  Activity SignIN-->
+
+    <string name="welcome_back">Welcome to Cab-E!</string>
+    <string name="whats_your_mail_address">What\'s your email address?</string>
+    <string name="i_forgot_my_password">I forgot my password ?</string>
+    <string name="dont_have_account">Don\'t have an account? Signup Here</string>
+    <string name="enter_your_mail_id">Enter the mail ID</string>
+    <string name="enter_your_password">Enter your password</string>
+    <string name="password_size">Password size must be atleast 6</string>
+
+    <string name="sample_mail_id">name@examplecom</string>
+    <string name="new_to_unico">New to Pikap User?</string>
+    <string name="mobile_Number">Enter Your Mobile Number</string>
+    <string name="otp">OTP</string>
+    <string name="sign_in_password">Password</string>
+    <string name="example_mobile_num">0987654321</string>
+    <string name="enter_password">Enter Password</string>
+    <string name="enter_otp">Enter OTP</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="resend_otp">Resend Code in</string>
+    <string name="enter_otp_digit" translatable="false">Enter 4 digits verification code \nsend to your phone number</string>
+
+    <string name="resend_otp_in">Resend OTP in</string>
+    <string name="otp_time">00:29</string>
+    <string name="number_entered">7845****29</string>
+    <string name="login_btn">LogIn</string>
+    <string name="send_otp_btn">Send OTP</string>
+    <string name="show_No_promocode">No Promo Codes available</string>
+    <!-- Error Messages-->
+    <string name="mobile_valid">Mobile number must be atleast 10 digits</string>
+    <string name="tip_amount">Tip Amount To Driver</string>
+    <string name="enter_amount">Enter Amount</string>
+    <string name="Successfull_signup">Signup Successful With Pikap User</string>
+    <string name="something_went_wrong_net">Something went wrong, Please check internet connection</string>
+    <string name="oops_connect_your_internet">Oops ! Connect your Internet</string>
+    <string name="server_down">Unable to reach server</string>
+    <string name="no_driver_phone">Driver will contact you at Scheduled Trip Time</string>
+    <string name="please_try_again">Please try again</string>
+    <string name="mobile_validation" translatable="false">Enter your mobile number</string>
+    <string name="email_validation">Enter your email ID</string>
+    <string name="not_valid_email">Not a valid email ID</string>
+    <string name="not_valid_mobile">Not a valid mobile number</string>
+    <string name="terms_conditon_msg">Please accept the terms &amp; conditions</string>
+    <string name="profile_img_err">Please Select Profile Image</string>
+    <string name="password_validation">Password could not be left empty</string>
+    <string name="first_name_empty">First name required</string>
+    <string name="last_name_empty">Last name required</string>
+    <string name="mobile_number_empty">Mobile number required</string>
+    <string name="mobile_number_validation">Mobile number must have numbers between 10 to 20 digits</string>
+
+    <!--Facebook App Id Account Kit -->
+    <string name="FACEBOOK_APP_ID" translatable="false"></string>
+    <string name="ACCOUNT_KIT_CLIENT_TOKEN" translatable="false"></string>
+
+    <!--Activity SignIn-->
+
+    <string name="password_placeholder">Password</string>
+    <!--Activity SignUp-->
+
+    <string name="name">Name</string>
+    <string name="view_profile">View profile</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+
+    <string name="enter_name">Enter Your Name</string>
+
+    <string name="signup_enter_password">Please Enter Password</string>
+    <string name="signup_enter_conf_password">Please Enter Confirm Password</string>
+    <string name="signup_password_not_match">Password Or Confirm Password Not Match</string>
+    <string name="signup_password_minimum">Password Length Minimum 6 Digits</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="i_agree">I agree to  </string>
+    <string name="terms_">Terms of Service</string>
+    <string name="terms_ser">I agree to Pikap User Terms of Service</string>
+    <!--Activity Profile-->
+    <string name="Cash_name" tools:ignore="MissingTranslation">Cash</string>
+    <string name="Card_name" tools:ignore="MissingTranslation">Card</string>
+    <string name="wallet_name" tools:ignore="MissingTranslation">Wallet</string>
+    <string name="profile">Profile</string>
+    <string name="Add_cardDetails" tools:ignore="MissingTranslation">Please enter card details to complete registration</string>
+
+    <string name="personal">Personal</string>
+    <string name="Edit_Profile">Edit Profile</string>
+    <string name="ticket_open">Open</string>
+    <string name="ticket_inprogress">In Progress</string>
+    <string name="ticket_closed">Closed</string>
+    <!--Ride Status-->
+    <string name="trip_status">Trip Status</string>
+    <string name="searching_status">Searching</string>
+    <string name="cancelled_status">Cancelled</string>
+    <string name="accepted_status">Accepted</string>
+    <string name="started_status">Started</string>
+    <string name="arrived_status">Arrived</string>
+    <string name="pickedup_status">Pickedup</string>
+    <string name="dropped_status">Dropped</string>
+    <string name="completed_status">Completed</string>
+    <string name="scheduled_status">Scheduled</string>
+    <string name="end_status">End</string>
+
+    <string name="booking_id">Booking Id</string>
+
+    <!--Error Message Information-->
+
+    <string name="something_went_wrong">Something went wrong</string>
+
+
+    <string name="enquiry_field">Please fill in enquiry</string>
+    <!--True or False -->
+    <string name="True">true</string>
+    <string name="False">false</string>
+    <string name="otp_validation">Enter OTP field is required</string>
+    <string name="inncorrect_otp">Incorrect OTP</string>
+    <string name="confirm_password_validation">Password mismatch</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="note"> Please enter the otp </string>
+    <string name="secrete_code">Enter OTP</string>
+
+    <!--Navigation Items-->
+
+    <string name="action_trips">Your Trips</string>
+    <string name="action_payment">Payment</string>
+    <string name="action_pending_due">Pending Due</string>
+    <string name="action_rate_card">Rate Card</string>
+    <string name="action_offers">Offers</string>
+    <string name="action_promocode">Promo Code</string>
+    <string name="action_emergency_contact">Emergency</string>
+    <string name="action_settings_item">Settings</string>
+    <string name="action_about_item">About</string>
+    <string name="action_support">Support</string>
+    <string name="share_trip">Share Ride Details</string>
+
+    <string name="action_wallet">Wallet</string>
+    <string name="Add_Money">Add Money</string>
+    <string name="action_language">Language</string>
+    <string name="action_favorite">Favourite Address</string>
+    <string name="action_notification">Notification</string>
+    <string name="action_refer_earn">Refer &amp; Earn</string>
+    <string name="drive_with_unico">Drive with Cab-E</string>
+
+    <string name="team_unico">Team Pikap User</string>
+    <string name="happy_ride">Happy Ride</string>
+    <!--Spinner Support Fragment-->
+
+    <string-array name="support_type">
+        <item>Driver Behaviour</item>
+        <item>Driver Driving Skills</item>
+        <item>Lost Property</item>
+        <item>Trip Charges</item>
+    </string-array>
+    <string name="Ticket_status">Ticket Status</string>
+    <!--Navigation Drawer-->
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="action_settings">Settings</string>
+    <string name="logout_user">Logout user! </string>
+
+
+    <!--Home Fragment-->
+    <!--  layout_service_type-->
+    <string name="select_payment_mode"><u>select/Add</u></string>
+    <string name="pre_book">Pre-Book</string>
+    <string name="request_now">Ride now</string>
+    <string name="message">Message</string>
+    <string name="OK">OK</string>
+    <string name="welcome_txt">Hi there,</string>
+    <string name="where_are_you_going">Where are you going?</string>
+    <string name="stops_label">Please keep stops to 3 minutes or less</string>
+    <string name="stops_desc">As a courtesy for your driver\'s time,Please limit each stop to 3 minutes or less,otherwise your fare may change</string>
+    <string name="search_destination">Search Destination</string>
+    <string name="pick_me_up_here">Pick Me Up Here</string>
+    <string name="source_location">Your location</string>
+    <string name="location">Location</string>
+    <string name="destination_location">Where to?</string>
+    <string name="enter_destination">Enter destination</string>
+    <string name="enter_source">Enter source</string>
+    <string name="enter_stop1">Enter stop one</string>
+    <string name="enter_stop2">Enter stop two</string>
+    <string name="frg_act_add_home">Home</string>
+    <string name="frg_act_add_work">Work</string>
+    <string name="add_home">Home</string>
+    <string name="add_work">Work</string>
+    <string name="roundoff" translatable="false">Rounded Off</string>
+    <string name="coupon">Coupon Savings</string>
+    <string name="acce">Total Access Fee</string>
+    <string name="ridefare">Ride fare</string>
+    <string name="bill">Bill Details</string>
+    <string name="invoicecopy">Get Invoice copy</string>
+    <string name="gethelp">Get Help</string>
+    <string name="DriverRating">Driver Rating</string>
+    <string name="vlid">Please enter valid code</string>
+    <string name="addem">Please add emergency contact</string>
+    <string name="app">Please choose approriate time</string>
+    <string name="stop1fill">Please fill in stop1 address</string>
+    <string name="src">Please select source address to proceed</string>
+    <string name="dec">Please select destination address to proceed</string>
+    <string name="contact">Contact</string>
+    <string name="Driveron">Driver is on the way</string>
+    <string name="Drivera">Driver arrived at your location</string>
+    <string name="your">You are on Ride</string>
+    <string name="Youre">You reached your destination</string>
+    <string name="rate">Ride Complete</string>
+
+    <string name="delete">Delete</string>
+    <string name="pick_me_start">Start</string>
+    <string name="destination_text">Destination</string>
+    <string name="stop_label_one">Add Stop</string>
+    <string name="stop_label_two">Stop 2</string>
+    <string name="destination_desc">Select a designated drop-off by using the list or dragging on the map</string>
+    <string name="destination_edit_desc">Drag map or tap to edit destination</string>
+    <string name="pin_location">Set location on pin</string>
+    <string name="good_morning">Good Morning,</string>
+    <string name="good_noon">Good Afternoon,</string>
+    <string name="good_eve">Good Evening,</string>
+    <string name="good_ngt">Good Night,</string>
+
+    <!--  layout_finding_driver-->
+    <string name="looking_for_ride">Relax, Connecting drivers nearby ..</string>
+    <string name="share">Share</string>
+    <string name="cancel_ride_alert">Are you sure want to cancel the &service;?</string>
+    <string name="no_providers_found">No one found at the moment to take your &service;, Please try after sometime</string>
+    <string name="no_drivers_found">No Drivers available to take your Trip</string>
+    <string name="driver_busy">Your trip was cancelled by the driver.Please contact us for support</string>
+    <string name="ride_cancel">Your trip was cancelled</string>
+    <string name="retry">Retry Now</string>
+    <string name="try_later">Later</string>
+    <string name="my_address">My addressess</string>
+    <string name="frg_act_saved_address">Save Place</string>
+    <string name="frg_act_favt_address">Favourites</string>
+    <string name="frg_act_favt_addresss">Favourite Address</string>
+    <string name="replace">Replace</string>
+    <string name="f_loc_replace_saved_address">Replace Saved Address?</string>
+    <string name="f_loc">Address</string>
+
+
+    <string name="f_loc_delete">Delete</string>
+    <string name="frg_act_edit">Edit</string>
+
+    <!-- Change password-->
+    <string name="edit_password">Edit Passowrd</string>
+    <!-- Alert Error-->
+
+    <string name="pp_name">Enter Name</string>
+    <string name="pp_mobile_no">Enter MobileNo</string>
+    <string name="pp_crnt_password">Enter Current Password</string>
+    <string name="pp_chng_password">Enter Change Password</string>
+    <string name="pp_confm_password">Enter Confirm Password</string>
+    <string name="pp_password_minimum">Password Length Minimum 6 Digits</string>
+    <string name="pp_cnfrm_password_minimum">Password Length Minimum 6 Digits</string>
+    <string name="pp_password_not_match">Password Or Confirm Password Not Match</string>
+    <!--  Success-->
+
+    <string name="save_success">Profile Updated Successfully</string>
+
+
+    <!-- Forgot Password-->
+    <string name="enter_your_mail_address">Enter your Email Address</string>
+    <string name="verify_with_OTP">Verify with OTP</string>
+    <string name="send_via_mail">Sent via mail to you Registered Phone</string>
+    <string name="send_invoice_mail" translatable="false">Invoice copy send to Registerd Email</string>
+
+    <string name="password_reset"><i>Your password reset link will be sent to your entered phone<br>where you can create the new password
+    </br></i></string>
+
+    <string name="f_forget_pass">Forget Password</string>
+    <string name="f_email">Email ID</string>
+    <string name="f_send">Send</string>
+    <string name="f_next">Next</string>
+    <string name="f_reset">Reset</string>
+    <string name="valid_image">No image found</string>
+    <!--Layout Service-->
+
+    <string name="service">Service</string>
+    <string name="extra">Extras</string>
+    <string name="ratecard">Rate Card</string>
+    <string name="service_next">Next</string>
+    <string name="apprx_fare">Apprx Fare</string>
+    <string name="swipe">Choose or Swipe for more</string>
+    <!--Language-->
+    <string name="demo_error">This Feature is not on Demo.kindly contact sales team to include on your project</string>
+    <string name="change_language">Change Language</string>
+    <string name="language">Language</string>
+    <string name="lang_desc">Select the preferred language</string>
+    <string name="lang_french">French</string>
+    <string name="lang_swahili">Swahili</string>
+
+    <string name="select">Select</string>
+    <string name="lang_spanish">Spanish</string>
+    <string name="lang_german">German</string>
+    <string name="lang_arabic">Arabic</string>
+    <string name="lang_english">English</string>
+    <!--Layout Extra-->
+
+    <string name="general">General</string>
+    <string name="promo_code">Promo Code</string>
+    <string name="get_promo_code">Get Promo Code</string>
+    <string name="save_extras">Save</string>
+    <string name="promo" translatable="false">No PromoCode Available</string>
+
+    <string name="Youm">You may be charged for this cancellation</string>
+    <string name="Arecan">Are you sure you want to cancel?</string>
+    <string name="EntercancelReason">Enter cancel Reason</string>
+    <string name="Dontcancel">Dont cancel</string>
+    <string name="CancelRide">Cancel Ride</string>
+    <string name="Confirm">Confirm</string>
+    <string name="Trip">Trip</string>
+    <string name="Done">Done</string>
+    <string name="trip_cancel_reason">Enter cancel Reason</string>
+
+    <!-- Layout RateCard-->
+
+    <string name="est_fare_desc">Note: This is approximate fare for your drop location. This may change with your route</string>
+    <string name="know_more">KNOW MORE</string>
+    <!-- Layout Invoice-->
+
+    <string name="payment_type">Payment Type :</string>
+    <string name="invoice_cash">Cash</string>
+    <string name="invoice_card">Card</string>
+    <string name="invoice_card_desc">Payment will be made via Card</string>
+    <string name="invoice_cash_desc">Kindly Collect Cash from Customer</string>
+    <string name="invoice_booking_id">Booking ID</string>
+    <string name="invoice_distance">Distance</string>
+    <string name="invoice_total">Total</string>
+    <string name="invoice_no_of_seat">4 Seats</string>
+    <string name="company_name"> &appName; Taxi - Invoice</string>
+    <string name="company_address">45A, Balasubramaniam Rd, Saibaba Colony, K K Pudur, Coimbatore, Tamil Nadu 641038</string>
+    <string name="company_phone">Ph: 096269 93995</string>
+    <string name="company_website">info@ngfot.com</string>
+    <string name="trip_fare">Trip Fare</string>
+    <string name="base_fare">Base Fare</string>
+    <string name="flat_fee">Flat Fare</string>
+    <string name="distance_fare">Distance Fare</string>
+    <string name="min_fare">Minute Fare</string>
+    <string name="waiting_fare">Onboarding Waiting Fare</string>
+    <string name="stop_waiting_fare">Stops Waiting Fare</string>
+    <string name="total">Total</string>
+    <string name="toll">Toll</string>
+    <string name="vat">Tax</string>
+    <string name="extra_fare">Extra Fare</string>
+    <string name="discount">Discount</string>
+
+    <!--Layout Approximate List-->
+
+    <string name="list_car_name">ECONOMY - SEDAN</string>
+    <string name="list_distance">Distance</string>
+    <string name="price_details">Price details</string>
+    <string name="list_time">Time</string>
+    <string name="list_tax_price">Tax Price</string>
+    <string name="list_base_price">Base Price</string>
+    <string name="list_estimation_fare">Estimation Fare</string>
+    <string name="list_no_of_seat">4 Seats</string>
+
+    <!--Fragment RateCard List-->
+
+    <string name="f_rate_car_name">ECONOMY - SEDAN</string>
+    <string name="f_rate_distance">Distance</string>
+    <string name="f_rate_waiting">Waiting</string>
+    <string name="f_rate_fixed">Fixed</string>
+
+    <!--Layout Ontrip-->
+
+    <string name="message_ontrip">Message :</string>
+    <string name="share_ontrip">Share</string>
+    <string name="cancel_ontrip">Cancel</string>
+    <string name="pick_up">PickUp Location :</string>
+    <string name="pick_up_location">Pickup</string>
+    <string name="drop_off">Drop Location :</string>
+
+
+    <!--  Layout Rating-->
+
+    <string name="rating_driver_name">Help John Improve</string>
+    <string name="rating_driver_desc">How would you rate communication between you and john</string>
+    <string name="enter_comment">Add a comment</string>
+    <string name="rating_submit">Submit</string>
+    <string name="rate_your_ride">Rate your Ride</string>
+    <string name="excellent">Excellent</string>
+    <string name="good_driving">Good Driving</string>
+    <string name="punctuality">Punctuality</string>
+    <string name="proper_route">Proper Route</string>
+    <!--Layout Custom Alert-->
+
+    <string name="alert_success">Success</string>
+    <string name="alert_error">Error</string>
+    <string name="alert_success_desc">Success Description</string>
+    <string name="alert_error_desc">Error Description</string>
+    <string name="alert_ok">OK</string>
+
+    <!-- Layout Additional info -->
+    <string name="addition_info">Additional Information</string>
+    <string name="travel_with_pet">Travelling with Pet</string>
+    <string name="station_wagon">Station Wagon</string>
+    <string name="handicap_access">Handicap access</string>
+    <string name="family">Family</string>
+    <string name="booster_seat">Booster Seat</string>
+    <string name="booster_seat_desc">For children over years or under 15Kg</string>
+    <string name="rear_facing_child_seat">Rear facing child seat</string>
+    <string name="ladies_only_ride">Ladies only Ride?</string>
+    <string name="fixed_rate">Enable Fixed Rate</string>
+
+    <string name="driver_message">Your Message to Driver</string>
+    <string name="driver_message_desc">you can add your message/info to driver</string>
+
+
+    <!--Layout Book Later-->
+
+    <string name="next">Next</string>
+    <string name="confirm">Confirm</string>
+    <string name="sample_time">Sample Time</string>
+    <string name="sample_date_time">Sample Date And Time</string>
+    <string name="schedule">Schedule</string>
+    <string name="schedule_trip">Schedule a trip</string>
+    <string name="edit_payment">Edit Payment</string>
+    <!--Alert-->
+
+    <string name="f_pop_sos">SOS</string>
+    <string name="f_pop_sos_desc">Are you sure want to send SOS message to family and friends</string>
+    <string name="f_pop_sos_emer">Emergency</string>
+    <string name="f_pop_sos_text">Text Message</string>
+    <string name="f_pop_sos_whats">Whats App Message</string>
+    <string name="f_pop_sos_playstore">Application Currently Not Installed</string>
+    <string name="f_pop_sos_install">Install</string>
+    <string name="f_pop_sos_no">No</string>
+
+    <!-- Fragment Payment-->
+    <string name="payment">Payment</string>
+    <string name="payment_mode">Payment Mode</string>
+    <string name="payment_methods">Payment Methods</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="payment_info">Your payment information will be stored securely</string>
+    <string name="confie">Confirm Pickup Location</string>
+    <string name="available_payment_methods">Available payment methods</string>
+    <string name="cash">Cash</string>
+    <string name="wallet">Wallet</string>
+    <string name="card">Card</string>
+    <string name="available_cards">Available Cards</string>
+    <string name="youcan">You can edit your pickup location by dragging the map</string>
+    <string name="addnote">Add note to driver</string>
+    <string name="con">Confirm and Request</string>
+    <string name="forr">For an easy pickup,you can add a note for driver</string>
+    <string name="pickup">Pickup note</string>
+    <string name="delete_card">Are You Sure Want To Delete</string>
+    <string name="engui">For Support/Enquiry</string>
+    <!--App update-->
+    <string name="version_up_message">There is a new version of Pikap User App available, this version is no longer supported.</string>
+    <string name="version_up_title">Update</string>
+    <string name="version_up_now">Update now</string>
+    <string name="version_up_later">Later</string>
+    <!--Wallet-->
+    <string name="balance_title">Total Balance</string>
+    <string name="wallet_balance">Add money</string>
+    <string name="add_money_to">Please add valid amount</string>
+    <string name="safe_secure">Its Quick safe &amp; secure</string>
+    <!--Fragment PendingDue-->
+
+    <string name="pending_due">Pending Due</string>
+    <string name="due_title">No Pending Due Available</string>
+    <string name="due_description">No Pending Due Available</string>
+
+    <!-- Service detail-->
+    <string name="service_type_description">Enjoy the hastle free ride to reach your destination quickly.Extra legroom for your comfort and free wifi.Fits upto 3 people</string>
+    <string name="route_change_description">Total fare may change due in case of any route or destination changes of if your ride takes longer due to traffic or other factorsTotal fare may change due in case of any route or destination changes of if your ride takes longer due to traffic or other factors</string>
+    <!--Fragment About-->
+    <string name="add_to_fav">Add to favorites</string>
+    <string name="add_to_faved">Favorited</string>
+    <string name="Add_tip">Add Tip</string>
+    <string name="Add_tip_desc">100% of tips go to drivers</string>
+    <string name="No_tip">No tip</string>
+    <!-- Alert-->
+
+    <string name="f_pop_web_terms">Terms Of Uses</string>
+    <string name="f_pop_web_privacy">Privacy And Policy</string>
+    <string name="f_pop_web_faq">FAQ</string>
+    <string name="cancelre">Enter cancel Reason</string>
+
+    <!--Fragment Offers-->
+
+    <string name="offers">Offers</string>
+
+    <string name="offers_empty">No Offers Fouund  In Details</string>
+
+    <!--Activity AddCard-->
+
+    <string name="add_payments">Add Card</string>
+    <string name="add_payment">Add Payment</string>
+
+    <string name="enter_card_detail">Enter your card details</string>
+    <string name="add">Add Card</string>
+    <string name="enter_card_details">Card details not valid</string>
+    <string name="enter_Month">Invalid month</string>
+
+
+    <!--Fragment History-->
+
+    <string name="past_trips">Past Trips</string>
+    <string name="upcoming_trips">Upcoming Trips</string>
+
+    <!--Fragment Past Trip-->
+
+    <string-array name="select_duration">
+
+        <item>Today</item>
+        <item>Past 7 Days</item>
+        <item>Past 30 Days</item>
+    </string-array>
+
+    <!-- time periodi-->
+    <string-array name="time_period">
+        <item>Today</item>
+        <item>Week</item>
+        <item>Month</item>
+        <item>Year</item>
+        <item>All</item>
+    </string-array>
+
+    <string name="no_past_trip">You have not taken trips</string>
+    <string name="no_past_trip_desc">As soon as you finish a ride, all of your relevant details will be found here</string>
+
+
+    <!--Fragment Up Coming Trip-->
+
+    <string name="no_upcoming_trip">You have no upcoming trips</string>
+    <string name="no_upcoming_trip_desc">As soon as you book a ride, all of your relevant details will be found here</string>
+
+
+    <!--Fragment Emergency Contact-->
+
+    <string name="action_contact">Emergency</string>
+    <string name="eclimit">Maximum you can add 5 contacts to your Emergency List</string>
+    <string name="emergencytxt">An SOS message, including your GPS coordinates will be sent to your Emergency Contacts</string>
+
+    <string name="add_contact">Add Contact</string>
+    <string name="contact_title">No Emergency Contact Added</string>
+    <string name="contact_desc">Please add  Emergency Contact</string>
+
+    <!--Fragment Settings-->
+
+    <string name="app_details">App Details</string>
+    <string name="legal">Legal</string>
+    <string name="terms">Terms &amp; Condition</string>
+    <string name="policy">Privacy Policy</string>
+    <string name="share_app">Share App</string>
+    <string name="share_app_frd">Share App with friend</string>
+    <string name="action_logout">Logout</string>
+    <string name="map_style">Map Style</string>
+    <string name="night_mode">Night Mode</string>
+    <string name="satellite_mode">Satellite Mode</string>
+    <string name="visit_our_site">Visit our website</string>
+    <string name="app_version">Version</string>
+    <string name="call_support_center">Call Support Center</string>
+    <string name="mail_support_center">Mail Support Center</string>
+    <string name="ride_with_app">Want to drive with &appName; Driver?</string>
+    <string name="get_driver_app">Get Driver App</string>
+    <string name="sorry_for_inconvinent">Sorry for inconvenient,Our assisants are busy right now</string>
+    <string name="logout_alert">Are you sure want to logout?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="help">Help</string>
+    <string name="version">&#169; 2024 Cab-E User.Version </string>
+    <!--Driver Note-->
+
+    <string name="banned_txt">Account disabled. Please contact the administrator.</string>
+
+    <string name="add_driver_note">Add Note for Driver</string>
+    <!--Fragment FAQ-->
+    <string name="faq_title">FAQ</string>
+    <string name="no_avaliable_service">service not available!, kindly check selected location and try again</string>
+
+
+    <!-- Fragment Support-->
+
+    <string name="submit">Submit</string>
+    <string name="done">Done</string>
+    <string name="please_select">Please Select</string>
+
+    <string name="driver_behaviour">Driver Behaviour</string>
+    <string name="driving_skills">Driver Driving Skills</string>
+    <string name="lost_property">Lost Property</string>
+    <string name="trip_charges">Trip Charges</string>
+
+
+    <string name="driver_behaviourLbl">Responses to your complaint will be sent to your email address </string>
+
+    <string name="driving_skillLbl">Your complaint will be acknowledged promptly.\n
+        We will take the most appropriate disciplinary action in relation to your complaint. This will be based on the information you provide us and the information we collect as part of our investigation.\n
+        We will contact you if further information is required</string>
+
+    <string name="lost_propertyLbl"><B>You lost something on your trip - how do you get it back?</B>\n
+        If you left something behind on this trip, please let us know.\n
+        Please note that only trips taken via the &appName; app are traceable.</string>
+
+    <string name="trip_chargeLbl"><B>You lost something on your trip - how do you get it back?</B>\n
+        If you left something behind on this trip, please let us know.\n
+        Please note that only trips taken via the &appName; app are traceable.</string>
+
+    <!--  Error Layout-->
+
+    <string name="no_notification">Waiting for notifications?</string>
+    <string name="no_notification_desc">We will send you notification if something happens new</string>
+
+    <string name="no_search_result">No Search results!!1</string>
+    <string name="no_search_result_desc">No result found on your search. Try next time</string>
+
+    <string name="no_corporate">Create Corporate Profile</string>
+    <string name="no_corporate_desc">Create this profile, to get your work related ride details and invoice on your corporate email</string>
+
+
+    <string name="z">No Internet</string>
+    <string name="no_internet_desc">System is Offline Please Check your Internet Connection And try Again</string>
+
+    <string name="no_loc_service">Please Enable Location</string>
+    <string name="no_loc_service_desc">System is Offline Please Check your Location Connection And try Again</string>
+
+    <string name="tap_to_loc">Tap To Location Enable</string>
+    <string name="tap_to_network">Tap To Network Connection</string>
+    <!--offers -->
+    <string name="Usage_Count">Usage Count: </string>
+    <string name="Start">Start : </string>
+    <string name="Expiry">Expiry : </string>
+
+    <!--Map Fragment-->
+
+    <string name="where_to_go">Where to go?</string>
+    <string name="favorite_txt">Favorite Place</string>
+    <string name="youcanaddmaximumof5contacts">you can add maximum of 5 contacts</string>
+
+    <!--Goggle Map-->
+    <string name="mapbox_access_token" translatable="false">MAPBOX_ACCESS_TOKEN</string>
+
+
+    <!--<string name="google_map_api" translatable="false">AIzaSyDubx1_iOO2LqxS1ORDGAwKiUHVAboi-pg</string>-->
+    <string name="google_map_api" translatable="false">AIzaSyASZQgAm74PU7w6Id0K-wQXOEKFALs79nY</string>
+
+    <!-- Dummy value-->
+
+    <string name="dummy_fare">$ 14.35</string>
+
+
+    <!--Activity History Detail-->
+    <string name="history">History</string>
+    <string name="comments">Comments</string>
+    <string name="cancel_ride">Cancel ride</string>
+    <string name="cancel_ride_desc">Do you want to cancel &service; ?</string>
+    <string name="call_btn">Call</string>
+    <string name="view_invoice">View receipt</string>
+    <string name="booking_return">Return Booking</string>
+    <string name="ok">Ok</string>
+    <string name="booking_same">Same Trip</string>
+    <string name="HelpSupport">Help &amp; Support</string>
+
+    <!--Country Code -->
+
+    <string name="search_hint">Search</string>
+    <string name="no_result_found">Results not found</string>
+    <string name="select_country">Select a county</string>
+
+    <!--Fragment Personal Profile-->
+
+    <string name="personal_name">Name</string>
+    <string name="personal_change_pass">Change Password</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_save">Save</string>
+    <string name="mobile_no">Phone</string>
+    <string name="enter_mobile_no">Enter your mobile number</string>
+    <string name="get_otp">Get OTP</string>
+
+    <string name="email_id">Email</string>
+
+    <!--Activity Profile-->
+    <string name="fav_driver">Favorite Driver</string>
+
+    <string name="gal_txt">Choose from Gallery</string>
+    <string name="add_photo">Add Photo!</string>
+    <string name="take_photo">Take Photo</string>
+    <!--Fragment Corporate Profile-->
+
+    <string name="corp_title">Pikap User Corporate Profile</string>
+    <string name="corp_description">Choose this profile when booking \n work-related rides.Get invoices and \n expense  report in your official email.</string>
+
+    <!--Fragment Change Password-->
+
+    <string name="f_change_pass">Change Password</string>
+    <string name="f_current_password">Current Password</string>
+    <string name="f_password">Password</string>
+    <string name="f_confirm_password">Confirm Password</string>
+    <string name="f_save">Save</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!--Change Password-->
+    <string name="change_password_title">Change Password</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+
+    <string name="confirm_pwd">Confirm Password</string>
+    <string name="please_enter_current_pass">Please enter current password</string>
+    <string name="please_enter_new_pass">Please enter new password</string>
+    <string name="please_enter_confirm_pass">Please enter confirmation password</string>
+    <string name="different_passwords">Password doesn\'t match</string>
+    <string name="commision">Service charge</string>
+    <string name="request_cancel">You have cancelled the trip successfully</string>
+    <string name="cancel">Cancel</string>
+    <!--Volley error-->
+    <string name="error_network_timeout">Slow Internet. Request Timeout</string>
+    <string name="error_no_network">Connect to your Internet</string>
+    <string name="error_auth_failure">Request Authentication failure</string>
+    <string name="error_server_connection">Can not connect to server. Check your internet</string>
+    <string name="error_network">Network error</string>
+    <string name="error_parse">Request parse error</string>
+
+    <!--alert-->
+    <string name="alert_logout_title">Logout</string>
+    <string name="alert_logout_msg">Are </string>
+
+    <string name="alert_corporate_title">Corporate Ride</string>
+    <string name="alert_corporate_msg">Are you sure, want to take ride with corporate account? </string>
+
+    <!--sign in-->
+    <string name="welcome_to_unico">Welcome to</string>
+    <string name="unico">Pikap User</string>
+    <string name="get_started">Get Started!</string>
+    <string name="forget_pwd"> Forget Password</string>
+    <string name="verify_password">Verify Password</string>
+    <string name="verify_code"> Verify code</string>
+    <string name="email">Email</string>
+    <!--<string name="Signin"> </string>-->
+
+
+    <string name="status">Trip Status</string>
+    <string name="distance"> Distance</string>
+    <string name="service_name">Service Name</string>
+    <string name="created_time">Booking Time</string>
+    <string name="finished_time">Trip Start Time</string>
+    <string name="are_you_sure">Are you sure want to remove?</string>
+    <string name="add_money">Add Money</string>
+    <string name="add_money_using">Add Money using</string>
+
+    <!--Coupon Activity-->
+    <string name="not_vaild_coupon">Coupon is not valid or may expired</string>
+    <string name="coupon_added">Coupon applied successfully</string>
+    <string name="add_coupon_txt">Add Coupon</string>
+    <string name="apply_coupon_txt">Apply Coupon</string>
+    <string name="apply">Apply</string>
+    <string name="added_coupon">Coupon\'s applied by you</string>
+    <string name="already_in_use_coupon">Coupon already used by you</string>
+    <string name="expire_date">Expire Date</string>
+    <string name="expired_coupon">Sorry, coupon has expired</string>
+    <string name="off">OFF</string>
+    <string name="the_applied_coupon">The coupon code applied is</string>
+    <string name="valid_until">Valid until</string>
+    <string name="enter_the_code">Enter coupon code</string>
+
+
+    <!--demo-->
+
+    <string name="update_success">Profile Updated.</string>
+    <string name="signup_mobile_no">Enter Mobile Number</string>
+
+
+    <!--Change Password Validation Error-->
+
+    <string name="current_password_error">Current Password Field Empty</string>
+    <string name="change_password_error">Change Password Field Empty</string>
+    <string name="confirm_password_error">Confirm Password Field Empty</string>
+
+
+    <!--Fragment Book Later Error-->
+
+    <string name="date_empty">Select Your Trip Date</string>
+    <string name="time_empty">Select Your Trip Time</string>
+    <string name="enter_time">Enter Time</string>
+    <string name="enter_date">Enter Date</string>
+    <string name="edit_ride">Edit</string>
+    <string name="sign_up_here"><u>Sign Up here</u></string>
+    <string name="driver_wallet">Passenger Wallet</string>
+    <string name="your_earnings">Your Earnings</string>
+    <string name="cashout">Cashout</string>
+    <string name="recharge">Recharge</string>
+    <string name="re_history">Recharge History</string>
+    <string name="Trips">Your Trips</string>
+    <string name="home_name" translatable="false">Home</string>
+    <string name="office_name" translatable="false">Office</string>
+
+    <string name="Enter_your_card" tools:ignore="MissingTranslation">Please Enter Your Card</string>
+    <string name="Select_your_card" tools:ignore="MissingTranslation">Please Select Your Card</string>
+
+    <string name="Trips_amount">Trips Amount</string>
+    <string name="no_internet">No Internet</string>
+    <string name="no_address">No address available</string>
+    <string name="title_activity_main2">MainActivity</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="previous">Previous</string>
+
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+
+    <string name="bt_form_hint_card_number">Card Number</string>
+    <string name="bt_form_hint_expiration">Expiration Date</string>
+    <string name="bt_form_hint_cvv">@string/bt_cvv</string>
+    <string name="bt_form_hint_cardholder_name">Cardholder Name</string>
+    <string name="bt_form_hint_postal_code">Postal Code</string>
+    <string name="bt_form_hint_country_code">Country Code</string>
+    <string name="bt_form_hint_mobile_number">Mobile Number</string>
+
+    <string name="bt_cvv">CVV</string>
+    <string name="bt_cvc">CVC</string>
+    <string name="bt_cid">CID</string>
+    <string name="bt_cvn">CVN</string>
+
+    <string name="bt_mm">MM / YY</string>
+    <string name="bt_yy">YY</string>
+
+    <string name="bt_month">Month</string>
+    <string name="bt_year">Year</string>
+
+    <string name="bt_card_number_required">Card number is required</string>
+    <string name="bt_card_number_invalid">Card number is invalid</string>
+    <string name="bt_cvv_required">%s is required</string>
+    <string name="bt_cvv_invalid">%s is invalid</string>
+    <string name="bt_expiration_required">Expiration date is required</string>
+    <string name="bt_expiration_invalid">Expiration date is invalid</string>
+    <string name="bt_cardholder_name_required">Cardholder name is required</string>
+    <string name="bt_postal_code_required">Postal code is required</string>
+    <string name="bt_country_code_required">Country code is required</string>
+    <string name="bt_mobile_number_required">Mobile number is required</string>
+
+    <string name="bt_save_card_checkbox_name">Save card</string>
+
+    <string name="reject_despatcher">Your Ride Has Been Cancelled By Dispatcher. Try Later</string>
+    <string name="tip" tools:ignore="ExtraTranslation">Tips</string>
+
+
+    <string name="cancel_driver">Your Ride Has Been Rejected By Drivers. Try Later</string>
+    <string name="you_cancel_ride">You Have Cancelled Your Ride</string>
+
+    <string name="reject_driver">Your Ride Has Been Rejected By Drivers. Try Later</string>
+    <string name="no_drivers">No drivers found</string>
+    <string name="cancel_ridee">Your ride has been cancled by Driver</string>
+
+    <string name="ref_heading">Invite your friends and get more exciting offers!</string>
+    <string name="ref_desc_one">Share the code below or ask them to enter it after they sign up. Your coupon will appear after their first ride.</string>
+    <string name="ref_desc_two">For your friends to receive their coupon, ensure that they use your referral before their first ride &amp; within 10 days of signup</string>
+    <string name="copy">Copied</string>
+    <string name="ref_earn">Refer &amp; Earn</string>
+    <string name="ref_invite_friends">Invite friends</string>
+    <string name="ref_copy_code">Copy code</string>
+    <string name="ref_code">Referral code if any</string>
+    <string name="share_error">Share applications not found!</string>
+    <string name="drive_with_aruride" >Drive with CAB-E</string>
+    <string name="otp_txt">Verifiy with OTP</string>
+    <string name="pickup_note">Pickup notes</string>
+    <string name="driver_note">Please add Pickup notes</string>
+
+    <string name="congratulation">Congratulation</string>
+    <string name="call_team">All drivers are busy now,Please try again later</string>
+    <string name="DATE">Date</string>
+    <string name="top_up">Top-up Value</string>
+    <string name="mode">Mode</string>
+    <string name="no_rides_today">You don\'t have any recharge history</string>
+    <string name="new_user">New to Pikap User?</string>
+    <string name="go_back">Go Back</string>
+    <string name="destination_empty">Please select destination address to proceed</string>
+    <string name="not_corporate">You are not a corporate account user. Kindly login to your corporate account to take Corporate Ride</string>
+    <string name="Contact">Contact</string>
+    <string name="Cancel">Cancel</string>
+    <string name="Support">Support</string>
+    <string name="Invoice_Details">Invoice Details</string>
+    <string name="dropoff">dropoff</string>
+
+</resources>
+

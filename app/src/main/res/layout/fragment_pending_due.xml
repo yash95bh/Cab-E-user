@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".NTFragment.FragmentPendingDue">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        android:background="@color/colorPrimary"
+        android:elevation="@dimen/_10sdp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/backArrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_margin="@dimen/_5sdp"
+            android:padding="@dimen/_2sdp"
+            android:src="@drawable/icon_backarrow_black" />
+
+        <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:text="@string/pending_due"
+            android:layout_marginLeft="@dimen/padding_5dp"
+            android:textColor="@color/text_color_header"
+            android:textSize="@dimen/_18sdp" />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/llpayDue"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/_5sdp"
+        android:gravity="center|top"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+            android:id="@+id/tv_pending_due"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="@dimen/_5sdp"
+            android:text="$ 0.0"
+            android:textColor="@color/text_color_white"
+            android:textSize="@dimen/_30sdp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+
+            <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                android:id="@+id/tv_ride_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="@dimen/_5sdp"
+                android:text="Status"
+                android:textColor="@color/colorAccent"
+                android:textSize="@dimen/_15sdp" />
+
+        </LinearLayout>
+        <androidx.cardview.widget.CardView
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/card_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_10sdp"
+            card_view:cardBackgroundColor="@color/white"
+            card_view:cardCornerRadius="@dimen/_13sdp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:orientation="vertical">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:gravity="center">
+                    <com.eviort.cabeuser.NTCustomView.NTTextView
+                        android:id="@+id/tv_booking_id"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center|left"
+                        android:padding="@dimen/_5sdp"
+                        android:text="Booking Id"
+                        android:textColor="@color/text_color_black"
+                        android:textSize="@dimen/_12sdp" />
+
+                    <com.eviort.cabeuser.NTCustomView.NTTextView
+                        android:id="@+id/tv_booking_date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:gravity="center|right"
+                        android:padding="@dimen/_5sdp"
+                        android:text="Booking Date"
+                        android:textColor="@color/text_color_black"
+                        android:textSize="@dimen/_12sdp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/selector_row"
+                    android:layout_margin="@dimen/_5sdp"
+                    android:padding="@dimen/_5sdp"
+                    android:gravity="center">
+                    <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center|left"
+                        android:padding="@dimen/_5sdp"
+                        android:text="Pickup Location"
+                        android:drawableLeft="@drawable/icon_marker_pick"
+                        android:drawablePadding="@dimen/_10sdp"
+                        android:textColor="@color/text_color_black"
+                        android:textSize="@dimen/_12sdp" />
+
+                    <com.eviort.cabeuser.NTCustomView.NTTextView
+                        android:id="@+id/tv_pick_loc"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center|left"
+                        android:padding="@dimen/_5sdp"
+                        android:text="Location"
+                        android:textColor="@color/light_gray"
+                        android:textSize="@dimen/_12sdp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/selector_row"
+                    android:layout_margin="@dimen/_5sdp"
+                    android:padding="@dimen/_5sdp"
+                    android:gravity="center">
+                    <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center|left"
+                        android:padding="@dimen/_5sdp"
+                        android:drawableLeft="@drawable/icon_marker_drop"
+                        android:drawablePadding="@dimen/_10sdp"
+                        android:text="DropOff Location"
+                        android:textColor="@color/text_color_black"
+                        android:textSize="@dimen/_12sdp" />
+
+                    <com.eviort.cabeuser.NTCustomView.NTTextView
+                        android:id="@+id/tv_drop_loc"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center|left"
+                        android:padding="@dimen/_5sdp"
+                        android:text="Location"
+                        android:textColor="@color/light_gray"
+                        android:textSize="@dimen/_12sdp" />
+                </LinearLayout>
+            </LinearLayout>
+
+
+        </androidx.cardview.widget.CardView>
+
+
+
+        <com.eviort.cabeuser.NTCustomView.NTButton
+            android:id="@+id/btnPayPendingDue"
+            style="@style/NTButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_15sdp"
+            android:text="Pay Pending Dues" />
+
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/ll_errorLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:orientation="vertical">
+
+        <include layout="@layout/layout_error"/>
+
+    </LinearLayout>
+
+</LinearLayout>

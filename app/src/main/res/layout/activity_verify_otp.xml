@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/lnrlyout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginRight="@dimen/_20sdp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/img_profile"
+                android:layout_width="@dimen/_70sdp"
+                android:layout_height="@dimen/_70sdp"
+                android:layout_centerHorizontal="true"
+                android:clickable="true"
+                android:elevation="5dp"
+                android:layout_gravity="center"
+                android:scaleType="centerCrop"
+                android:src="@drawable/otp" />
+
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:id="@+id/tv_name_profile"
+                style="@style/NTExtraLargeTextAppearance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:background="@color/transparent"
+                android:gravity="center"
+                android:minEms="10"
+                android:text="@string/verify_with_OTP"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_17sdp" />
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:id="@+id/txt_verify_otp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:padding="@dimen/_5sdp"
+                android:text="@string/enter_otp"
+                android:textAllCaps="false"
+                android:textColor="@color/colorGreyDark"
+                android:textSize="@dimen/_12sdp" />
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:id="@+id/txt_entered_no"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:padding="@dimen/_5sdp"
+                android:text="@string/number_entered"
+                android:textAllCaps="false"
+                android:textColor="@color/colorGreyDark"
+                android:textSize="@dimen/_12sdp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/lnrlyout"
+            android:layout_marginLeft="@dimen/_20sdp"
+
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_20sdp"
+            android:orientation="vertical">
+
+
+            <LinearLayout
+                android:id="@+id/ll_tip"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_42sdp"
+                android:orientation="horizontal"
+                android:padding="@dimen/_1sdp">
+
+                <com.eviort.cabeuser.NTCustomView.NTTextView
+                    android:id="@+id/text1"
+                    android:layout_width="@dimen/_35sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/_50sdp"
+                    android:background="@drawable/border_stroke_black"
+                    android:gravity="center"
+                    android:inputType="numberPassword"
+                    android:maxLength="1"
+                    android:text=""
+                    android:textColor="@color/black">
+
+
+                </com.eviort.cabeuser.NTCustomView.NTTextView>
+
+                <com.eviort.cabeuser.NTCustomView.NTTextView
+                    android:id="@+id/text2"
+                    android:layout_width="@dimen/_35sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/_10ssp"
+                    android:background="@drawable/border_stroke_black"
+                    android:gravity="center"
+                    android:inputType="numberPassword"
+                    android:maxLength="1"
+                    android:text=""
+                    android:textColor="@color/black">
+
+
+                </com.eviort.cabeuser.NTCustomView.NTTextView>
+
+                <com.eviort.cabeuser.NTCustomView.NTTextView
+                    android:id="@+id/text3"
+                    android:layout_width="@dimen/_35sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/_10ssp"
+                    android:background="@drawable/border_stroke_black"
+                    android:gravity="center"
+                    android:inputType="numberPassword"
+                    android:maxLength="1"
+                    android:text=""
+                    android:textColor="@color/black"
+                    >
+
+
+                </com.eviort.cabeuser.NTCustomView.NTTextView>
+
+                <com.eviort.cabeuser.NTCustomView.NTTextView
+                    android:id="@+id/text4"
+                    android:layout_width="@dimen/_35sdp"
+                    android:layout_height="match_parent"
+                    android:layout_marginLeft="@dimen/_10ssp"
+                    android:background="@drawable/border_stroke_black"
+                    android:gravity="center"
+                    android:inputType="numberPassword"
+                    android:maxLength="1"
+                    android:text=""
+                    android:textColor="@color/black">
+
+                </com.eviort.cabeuser.NTCustomView.NTTextView>
+
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:weightSum="1">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.4"
+                    android:gravity="end"
+                    android:text="@string/resend_otp_in"
+                    android:textSize="@dimen/_12sdp">
+
+                </TextView>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="@dimen/_5sdp"
+                    android:layout_weight="0.6"
+                    android:gravity="start"
+                    android:text="@string/otp_time"
+                    android:textSize="@dimen/_12sdp"
+                    android:textStyle="bold">
+
+                </TextView>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <com.eviort.cabeuser.NTCustomView.NTButton
+            android:id="@+id/btn_signin"
+            style="@style/NTButtonStylePrimaryBlack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginLeft="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginRight="@dimen/_20sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            android:text="@string/signin"
+            android:textSize="@dimen/_17sdp"
+            />
+    </RelativeLayout>
+
+
+</RelativeLayout>

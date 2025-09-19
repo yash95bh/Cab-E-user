@@ -1,0 +1,911 @@
+<?xml version="1.0" encoding="utf-8"?><!DOCTYPE resources [<!ENTITY appName "Pikap User"><!ENTITY Provider "Driver"><!ENTITY provider "driver"><!ENTITY Service "Ride"><!ENTITY service "ride">]>
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Pikap User</string>
+
+    <!--Activity Begin-->
+    <string name="signin">Iniciar sesión</string>
+    <string name="loged_in_Succuess">¡Inicia sesión con éxito!</string>
+    <string name="one_time_password" translatable="false">CÓDIGO DE SEGURIDAD</string>
+    <string name="otp_text" translatable="false">Ingrese amablemente el código recibido en su teléfono</string>
+    <string name="signup">Regístrate</string>
+    <string name="skip"><u>omitir</u></string>
+    <string name="corporate">Corporativo</string>
+    <string name="app_title">Pikap User</string>
+    <string name="buy_button" translatable="false">Buy</string>
+    <string name="description" translatable="false">Instantly gain special powers when ordering a super cookie</string>
+    <string name="lauren_nobel" translatable="false">Lauren Nobel</string>
+    <string name="merchant_id_not_set_message" translatable="false"><![CDATA[To request a Google Pay nonce, replace <b>ConfigHelper.GOOGLE_PAY_MERCHANT_ID</b> with your Google Pay Merchant ID.]]></string>
+    <string name="merchant_id_not_set_title" translatable="false">Missing Google Pay Merchant ID</string>
+    <string name="missing_application_id_message" translatable="false"><![CDATA[Please update <b>sqip.SQUARE_APPLICATION_ID</b> in <b>AndroidManifest.xml</b> if you want to be able to create a nonce.]]></string>
+    <string name="missing_application_id_title" translatable="false">Missing Square Application ID</string>
+    <string name="network_failure_title" translatable="false">Network Error</string>
+    <string name="network_failure" translatable="false">There was an error processing the payment, please check your network connection.</string>
+    <string name="pay_button" translatable="false">Pay 🍪</string>
+    <string name="pay_with_card" translatable="false">Pay with card</string>
+    <string name="place_your_order" translatable="false">Place your order</string>
+    <string name="price" translatable="false">$1.00</string>
+    <string name="refund_helper_text" translatable="false">You can refund this transaction through your Square dashboard, go to squareup.com/dashboard.</string>
+
+    <string name="server_host_not_set_message" translatable="false"><![CDATA[Check logcat <b>Info</b> messages for a CURL command to charge the nonce, or replace <b>ConfigHelper.CHARGE_SERVER_HOST</b> with your server host.]]></string>
+    <string name="server_host_not_set_title" translatable="false">Nonce generated but not charged</string>
+    <string name="ship_to" translatable="false">Ship to</string>
+    <string name="successful_order_message" translatable="false">Go to your Square dashboard to see this order reflected in the sales tab.</string>
+    <string name="successful_order_title" translatable="false">Your order was successful</string>
+    <string name="super_cookie" translatable="false">Super Cookie</string>
+
+    <string name="unsuccessful_order" translatable="false">Your order was not successful</string>
+    <!--  Activity SignIN-->
+
+    <string name="welcome_back">Pikap User \nViaja de forma segura</string>
+    <string name="whats_your_mail_address">¿Cuál es su dirección de correo electrónico?</string>
+    <string name="i_forgot_my_password">Olvidé mi contraseña ?</string>
+    <string name="dont_have_account">¿No tienes una cuenta? Registrate aquí</string>
+    <string name="enter_your_mail_id">Ingrese la identificación del correo</string>
+    <string name="enter_your_password">Ingresa tu contraseña</string>
+    <string name="password_size">El tamaño de la contraseña debe ser al menos 6</string>
+
+    <string name="sample_mail_id">name@examplecom</string>
+    <string name="new_to_unico">¿Nuevo en Pikap User?</string>
+    <string name="mobile_Number">Ingrese su numero celular</string>
+    <string name="otp">Fiscalía</string>
+    <string name="sign_in_password">Contraseña</string>
+    <string name="example_mobile_num">0987654321</string>
+    <string name="enter_password">Introducir la contraseña</string>
+    <string name="enter_otp">Ingresar OTP</string>
+    <string name="forgot_password">Has olvidado tu contraseña</string>
+    <string name="remember_me">Acuérdate de mí</string>
+    <string name="resend_otp">Reenviar código en</string>
+    <string name="enter_otp_digit" translatable="false">Ingrese el código de verificación de 4 dígitos \nenvíelo a su número de teléfono</string>
+
+    <string name="resend_otp_in">Reenviar OTP en</string>
+    <string name="otp_time">00:29</string>
+    <string name="number_entered">7845****29</string>
+    <string name="login_btn">Acceso</string>
+    <string name="send_otp_btn">Enviar OTP</string>
+    <string name="show_No_promocode">No hay códigos promocionales disponibles</string>
+    <!-- Error Messages-->
+    <string name="mobile_valid">El número de móvil debe tener al menos 10 dígitos</string>
+    <string name="tip_amount">Cantidad de propina para el conductor</string>
+    <string name="enter_amount">Ingrese la cantidad</string>
+    <string name="Successfull_signup">Registro exitoso con Pikap User</string>
+    <string name="something_went_wrong_net">Algo salió mal, por favor verifique la conexión a Internet</string>
+    <string name="oops_connect_your_internet">Ups ! Conecta tu Internet</string>
+    <string name="server_down">No se puede llegar al servidor</string>
+    <string name="no_driver_phone">El conductor se comunicará con usted a la hora de viaje programada</string>
+    <string name="please_try_again">Inténtalo de nuevo</string>
+    <string name="mobile_validation" translatable="false">Ingrese su numero celular</string>
+    <string name="email_validation">Ingrese su ID de correo electrónico</string>
+    <string name="not_valid_email">No es una identificación de correo electrónico válida</string>
+    <string name="not_valid_mobile">No es un número de móvil válido</string>
+    <string name="password_validation">La contraseña no se podía dejar vacía</string>
+    <string name="first_name_empty">Primer nombre (requerido</string>
+    <string name="last_name_empty">Apellido Necesario</string>
+    <string name="mobile_number_empty">Número de móvil requerido</string>
+    <string name="terms_conditon_msg">Por favor acepte los términos y condiciones.</string>
+    <string name="profile_img_err">Por favor seleccione imagen de perfil</string>
+    <string name="mobile_number_validation">El número de móvil debe tener números entre 10 y 20 dígitos</string>
+
+    <!--Facebook App Id Account Kit -->
+    <string name="FACEBOOK_APP_ID" translatable="false"></string>
+    <string name="ACCOUNT_KIT_CLIENT_TOKEN" translatable="false"></string>
+
+    <!--Activity SignIn-->
+
+    <string name="password_placeholder">Password</string>
+    <!--Activity SignUp-->
+
+    <string name="name">Nombre</string>
+    <string name="view_profile">Ver perfil</string>
+    <string name="password">Contraseña</string>
+    <string name="confirm_password">confirmar Contraseña</string>
+
+    <string name="enter_name">Introduzca su nombre</string>
+
+    <string name="signup_enter_password">Por favor, ingrese contraseña</string>
+    <string name="signup_enter_conf_password">Por favor ingrese Confirmar contraseña</string>
+    <string name="signup_password_not_match">Contraseña o Confirmar contraseña no coincide</string>
+    <string name="signup_password_minimum">Longitud de la contraseña Mínimo 6 dígitos</string>
+    <string name="first_name">Nombre</string>
+    <string name="last_name">Apellido</string>
+    <string name="i_agree">Acepto  </string>
+    <string name="terms_">Términos de servicio</string>
+    <string name="terms_ser">Acepto Pikap User Términos de servicio</string>
+    <!--Activity Profile-->
+    <string name="Cash_name" tools:ignore="MissingTranslation">Dinero</string>
+    <string name="Card_name" tools:ignore="MissingTranslation">Card</string>
+    <string name="wallet_name" tools:ignore="MissingTranslation">Wallet</string>
+    <string name="profile">Perfil</string>
+    <string name="Add_cardDetails" tools:ignore="MissingTranslation">Please enter card details to complete registration</string>
+
+    <string name="personal">Personal</string>
+    <string name="Edit_Profile">Editar perfil</string>
+    <string name="ticket_open">Abierto</string>
+    <string name="ticket_inprogress">En curso</string>
+    <string name="ticket_closed">Cerrado</string>
+    <!--Ride Status-->
+    <string name="trip_status">Estado del viaje</string>
+    <string name="searching_status">buscando</string>
+    <string name="cancelled_status">Cancelado</string>
+    <string name="accepted_status">Aceptado</string>
+    <string name="started_status">Comenzó</string>
+    <string name="arrived_status">Llegó</string>
+    <string name="pickedup_status">Recogido</string>
+    <string name="dropped_status">Abandonó</string>
+    <string name="completed_status">Terminado</string>
+    <string name="scheduled_status">Programado</string>
+    <string name="end_status">Fin</string>
+
+    <string name="booking_id">Identificación de la reserva</string>
+
+    <!--Error Message Information-->
+
+    <string name="something_went_wrong">Algo salió mal</string>
+
+
+    <string name="enquiry_field">Please fill in enquiry</string>
+    <!--True or False -->
+    <string name="True">true</string>
+    <string name="False">false</string>
+    <string name="otp_validation">Ingresar el campo OTP es obligatorio</string>
+    <string name="inncorrect_otp">OTP incorrecta</string>
+    <string name="confirm_password_validation">Contraseña no coincide</string>
+    <string name="reset_password">Restablecer la contraseña</string>
+    <string name="note"> Por favor ingrese el otp</string>
+    <string name="secrete_code">Ingresar OTP</string>
+
+    <!--Navigation Items-->
+
+    <string name="action_trips">Tus Viajes</string>
+    <string name="action_payment">Pago</string>
+    <string name="action_pending_due">pendiente debido</string>
+    <string name="action_rate_card">Tarjeta de tarifa</string>
+    <string name="action_offers">ofertas</string>
+    <string name="action_promocode">Código promocional</string>
+    <string name="action_emergency_contact">Emergencia</string>
+    <string name="action_settings_item">Ajustes</string>
+    <string name="action_about_item">Acerca de</string>
+    <string name="action_support">Soporte</string>
+    <string name="share_trip">Compartir detalles del viaje</string>
+
+    <string name="action_wallet">Billetera</string>
+    <string name="Add_Money">Agregar dinero</string>
+    <string name="action_language">Idioma</string>
+    <string name="action_favorite">Dirección favorita</string>
+    <string name="action_notification">Notificación</string>
+    <string name="action_refer_earn">Referir &amp; ganar</string>
+    <string name="drive_with_unico">Conduce con Pikap User</string>
+
+    <string name="team_unico">Equipo Pikap User</string>
+    <string name="happy_ride">paseo feliz</string>
+    <!--Spinner Support Fragment-->
+
+    <string-array name="support_type">
+        <item>Comportamiento del conductor</item>
+        <item>Driver Driving Skills</item>
+        <item>Lost Property</item>
+        <item>Trip Charges</item>
+    </string-array>
+    <string name="Ticket_status">Estado del boleto</string>
+    <!--Navigation Drawer-->
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="action_settings">Ajustes</string>
+    <string name="logout_user">Cerrar sesión de usuario!</string>
+
+    <string name="destination_empty">Seleccione la dirección de destino para continuar</string>
+
+    <!--Home Fragment-->
+    <!--  layout_service_type-->
+    <string name="select_payment_mode"><u>select/Add</u></string>
+    <string name="pre_book">Reservar de antemano</string>
+    <string name="request_now">Montar ahora</string>
+    <string name="message">Mensaje</string>
+    <string name="OK">DE ACUERDO</string>
+    <string name="welcome_txt">Hola,</string>
+    <string name="where_are_you_going">¿Adónde vas?</string>
+    <string name="stops_label">Mantenga las paradas a 3 minutos o menos.</string>
+    <string name="stops_desc">Como cortesía por el tiempo de su conductor, limite cada parada a 3 minutos o menos, de lo contrario, su tarifa puede cambiar</string>
+    <string name="search_destination">Destino de búsqueda</string>
+    <string name="pick_me_up_here">Recógeme aquí</string>
+    <string name="source_location">Tu ubicación</string>
+    <string name="location">Ubicación</string>
+    <string name="destination_location">¿A donde?</string>
+    <string name="enter_destination">Introduce el destino</string>
+    <string name="enter_source">Introduce la fuente</string>
+    <string name="enter_stop1">Introduzca la parada uno</string>
+    <string name="enter_stop2">Entra en la parada dos</string>
+    <string name="frg_act_add_home">Hogar</string>
+    <string name="frg_act_add_work">Trabajo</string>
+    <string name="add_home">Hogar</string>
+    <string name="add_work">Trabajo</string>
+    <string name="roundoff" translatable="false">Redondeado</string>
+    <string name="coupon">Cupón de Ahorro</string>
+    <string name="acce">Tarifa de acceso total</string>
+    <string name="ridefare">tarifa de viaje</string>
+    <string name="bill">Detalles de la factura</string>
+    <string name="invoicecopy">Obtener copia de factura</string>
+    <string name="gethelp">Consigue ayuda</string>
+    <string name="DriverRating">Calificación del conductor</string>
+    <string name="vlid">Por favor, introduzca un código válido</string>
+    <string name="addem">Por favor agregue contacto de emergencia</string>
+    <string name="app">Por favor elija el tiempo apropiado</string>
+    <string name="stop1fill">Por favor complete la dirección de la parada1</string>
+    <string name="src">Seleccione la dirección de origen para continuar</string>
+    <string name="dec">Seleccione la dirección de destino para continuar</string>
+    <string name="contact">Llamar</string>
+    <string name="Driveron">El conductor está en camino</string>
+    <string name="Drivera">El conductor llegó a su ubicación</string>
+    <string name="your">usted está en paseo</string>
+    <string name="Youre">Llegaste a tu destino</string>
+    <string name="rate">iViaje Completado!</string>
+
+    <string name="delete">Borrar</string>
+    <string name="pick_me_start">Comenzar</string>
+    <string name="destination_text">Destino</string>
+    <string name="stop_label_one">Añadir parada</string>
+    <string name="stop_label_two">parada 2</string>
+    <string name="destination_desc">Seleccione una entrega designada usando la lista o arrastrándola en el mapa</string>
+    <string name="destination_edit_desc">Arrastra el mapa o toca para editar el destino</string>
+    <string name="pin_location">Establecer ubicación en pin</string>
+    <string name="good_morning">Buen día,</string>
+    <string name="good_noon">Buenas tardes,</string>
+    <string name="good_eve">Buenas tardes,</string>
+    <string name="good_ngt">Buenas noches,</string>
+    <!--  layout_finding_driver-->
+    <string name="looking_for_ride">Relájate, Conectando conductores cerca..</string>
+    <string name="share">Compartir</string>
+    <string name="cancel_ride_alert">¿Está seguro de que desea cancelar &service;?</string>
+    <string name="no_providers_found">No se encontró a nadie en este momento para tomar su &service;
+        Intente después de algún tiempo</string>
+    <string name="no_drivers_found">No hay conductores disponibles para realizar su viaje</string>
+    <string name="driver_busy">El conductor canceló su viaje. Póngase en contacto con nosotros para obtener asistencia.</string>
+    <string name="ride_cancel">tu viaje fue cancelado</string>
+    <string name="retry">Reintentar ahora</string>
+    <string name="try_later">Más tarde</string>
+    <string name="my_address">mis direcciones</string>
+    <string name="frg_act_saved_address">Guardar lugar</string>
+    <string name="frg_act_favt_address">Favoritos</string>
+    <string name="frg_act_favt_addresss">Dirección favorita</string>
+    <string name="replace">Reemplazar</string>
+    <string name="f_loc_replace_saved_address">¿Reemplazar dirección guardada?</string>
+    <string name="f_loc">DIRECCIÓN</string>
+
+
+    <string name="f_loc_delete">Borrar</string>
+    <string name="frg_act_edit">Editar</string>
+
+    <!-- Change password-->
+    <string name="edit_password">Editar contraseña</string>
+    <!-- Alert Error-->
+
+    <string name="pp_name">Ingrese su nombre</string>
+    <string name="pp_mobile_no">Introduce el número de móvil</string>
+    <string name="pp_crnt_password">Introducir la contraseña actual</string>
+    <string name="pp_chng_password">Ingrese Cambiar Contraseña</string>
+    <string name="pp_confm_password">Ingresar Confirmar Contraseña</string>
+    <string name="pp_password_minimum">Longitud de la contraseña Mínimo 6 dígitos</string>
+    <string name="pp_cnfrm_password_minimum">Longitud de la contraseña Mínimo 6 dígitos</string>
+    <string name="pp_password_not_match">Contraseña o Confirmar contraseña no coincide</string>
+    <!--  Success-->
+
+    <string name="save_success">Perfil actualizado con éxito</string>
+
+
+    <!-- Forgot Password-->
+    <string name="enter_your_mail_address">Ingrese su dirección de correo electrónico</string>
+    <string name="verify_with_OTP">Verificar con OTP</string>
+    <string name="send_via_mail">Enviado por correo a su correo electrónico registrado</string>
+    <string name="send_invoice_mail" translatable="false">Copia de factura enviada a correo electrónico registrado</string>
+
+    <string name="password_reset"><i>Su enlace de restablecimiento de contraseña se enviará a su identificación de correo electrónico ingresada<br>donde puede crear la nueva contraseña</br>
+    </i></string>
+
+    <string name="f_forget_pass">Contraseña olvidada</string>
+    <string name="f_email">Identificación de correo</string>
+    <string name="f_send">Enviar</string>
+    <string name="f_next">Próximo</string>
+    <string name="f_reset">Reiniciar</string>
+    <string name="valid_image">Ninguna imagen encontrada</string>
+    <!--Layout Service-->
+
+    <string name="service">Servicio</string>
+    <string name="extra">Extras</string>
+    <string name="ratecard">Tarjeta de tarifa</string>
+    <string name="service_next">Próximo</string>
+    <string name="apprx_fare">Tarifa aproximada</string>
+    <string name="swipe">Elija o deslice para más</string>
+    <!--Language-->
+    <string name="demo_error">This Feature is not on Demo.kindly contact sales team to include on your project</string>
+    <string name="change_language">Cambiar idioma</string>
+    <string name="language">Idioma</string>
+    <string name="lang_desc">Seleccione el idioma preferido</string>
+    <string name="lang_french">French</string>
+    <string name="lang_swahili">Swahili</string>
+
+    <string name="select">Seleccionar</string>
+    <string name="lang_spanish">Español</string>
+    <string name="lang_german">German</string>
+    <string name="lang_arabic">Arabic</string>
+    <string name="lang_english">Ingles</string>
+    <!--Layout Extra-->
+
+    <string name="general">General</string>
+    <string name="promo_code">Código promocional</string>
+    <string name="get_promo_code">Obtener código de promoción</string>
+    <string name="save_extras">Ahorrar</string>
+    <string name="promo" translatable="false">No hay código promocional disponible</string>
+
+    <string name="Youm">Es posible que se le cobre por esta cancelación.</string>
+    <string name="Arecan">¿Estas seguro que quieres cancelar?</string>
+    <string name="EntercancelReason">Ingrese el motivo de cancelación</string>
+    <string name="Dontcancel">no cancelar</string>
+    <string name="CancelRide">Cancelar viaje</string>
+    <string name="Confirm">Confirmar</string>
+    <string name="Trip">Viaje</string>
+    <string name="Done">Hecho</string>
+    <string name="trip_cancel_reason">Ingresa el motivo de cancelación</string>
+    <!-- Layout RateCard-->
+
+    <string name="est_fare_desc">Nota: Esta es la tarifa aproximada para su ubicación de entrega. Esto puede cambiar con su ruta</string>
+    <string name="know_more">SABER MÁS</string>
+    <!-- Layout Invoice-->
+
+    <string name="payment_type">Tipo de pago :</string>
+    <string name="invoice_cash">Dinero</string>
+    <string name="invoice_card">Card</string>
+    <string name="invoice_card_desc">Payment will be made via Card</string>
+    <string name="invoice_cash_desc">Recoja amablemente el efectivo del cliente</string>
+    <string name="invoice_booking_id">ID de reserva</string>
+    <string name="invoice_distance">Distancia</string>
+    <string name="invoice_total">Total</string>
+    <string name="invoice_no_of_seat">4 asientos</string>
+    <string name="company_name"> &appName; Taxi - Invoice</string>
+    <string name="company_address">45A, Balasubramaniam Rd, Saibaba Colony, K K Pudur, Coimbatore, Tamil Nadu 641038</string>
+    <string name="company_phone">Ph: 096269 93995</string>
+    <string name="company_website">info@ngfot.com</string>
+    <string name="trip_fare">Tarifa de viaje</string>
+    <string name="base_fare">Tarifa base</string>
+    <string name="flat_fee">Tarifa Plana</string>
+    <string name="distance_fare">Tarifa de distancia</string>
+    <string name="min_fare">Tarifa por minuto</string>
+    <string name="waiting_fare">Tarifa de espera de embarque</string>
+    <string name="stop_waiting_fare">Deja de esperar la tarifa</string>
+    <string name="total">Total</string>
+    <string name="toll">Peaje</string>
+    <string name="vat">Impuesto</string>
+    <string name="extra_fare">Tarifa adicional</string>
+    <string name="discount">Descuento</string>
+
+    <!--Layout Approximate List-->
+
+    <string name="list_car_name">ECONÓMICO - SEDÁN</string>
+    <string name="list_distance">Distancia</string>
+    <string name="price_details">Detalles del precio</string>
+    <string name="list_time">Tiempo</string>
+    <string name="list_tax_price">Precio de impuestos</string>
+    <string name="list_base_price">Precio base</string>
+    <string name="list_estimation_fare">Tarifa estimada</string>
+    <string name="list_no_of_seat">4 asientos</string>
+
+    <!--Fragment RateCard List-->
+
+    <string name="f_rate_car_name">ECONOMY - SEDAN</string>
+    <string name="f_rate_distance">Distancia</string>
+    <string name="f_rate_waiting">Espera</string>
+    <string name="f_rate_fixed">Fijado</string>
+
+    <!--Layout Ontrip-->
+
+    <string name="message_ontrip">Mensaje :</string>
+    <string name="share_ontrip">Compartir</string>
+    <string name="cancel_ontrip">Cancelar</string>
+    <string name="pick_up">Lugar de recogida :</string>
+    <string name="pick_up_location">Levantar</string>
+    <string name="drop_off">Ubicación de entrega:</string>
+
+
+    <!--  Layout Rating-->
+
+    <string name="rating_driver_name">Ayuda a mejorar</string>
+    <string name="rating_driver_desc">¿Cómo calificaría la comunicación entre usted y</string>
+    <string name="enter_comment">Añadir un comentario</string>
+    <string name="rating_submit">Entregar</string>
+    <string name="rate_your_ride">Califica tu viaje</string>
+    <string name="excellent">Excelente</string>
+    <string name="good_driving">buena conducción </string>
+    <string name="punctuality">Puntualidad</string>
+    <string name="proper_route">Ruta adecuada</string>
+    <!--Layout Custom Alert-->
+
+    <string name="alert_success">Éxito</string>
+    <string name="alert_error">Error</string>
+    <string name="alert_success_desc">Descripción del éxito</string>
+    <string name="alert_error_desc">Error de descripción</string>
+    <string name="alert_ok">DE ACUERDO</string>
+
+    <!-- Layout Additional info -->
+    <string name="addition_info">información adicional</string>
+    <string name="travel_with_pet">Viajar con Mascota</string>
+    <string name="station_wagon">camioneta</string>
+    <string name="handicap_access">Acceso para discapacitados</string>
+    <string name="family">Familia</string>
+    <string name="booster_seat">Asiento elevador</string>
+    <string name="booster_seat_desc">Para niños mayores de años o menores de 15Kg</string>
+    <string name="rear_facing_child_seat">Asiento para niños mirando hacia atrás</string>
+    <string name="ladies_only_ride">Paseo solo para damas?</string>
+    <string name="fixed_rate">Habilitar tarifa fija</string>
+
+    <string name="driver_message">Su mensaje para el conductor</string>
+    <string name="driver_message_desc">puede agregar su mensaje/información al conductor</string>
+
+
+    <!--Layout Book Later-->
+
+    <string name="next">Próximo</string>
+    <string name="confirm">Confirmar</string>
+    <string name="sample_time">Tiempo de muestra</string>
+    <string name="sample_date_time">Muestra de fecha y hora</string>
+    <string name="schedule">Cronograma</string>
+    <string name="schedule_trip">programar un viaje</string>
+    <string name="edit_payment">Editar pago</string>
+    <!--Alert-->
+
+    <string name="f_pop_sos">LLAMADA DE SOCORRO</string>
+    <string name="f_pop_sos_desc">¿Está seguro de que desea enviar un mensaje de SOS a familiares y amigos?</string>
+    <string name="f_pop_sos_emer">Emergencias</string>
+    <string name="f_pop_sos_text">Mensaje de texto</string>
+    <string name="f_pop_sos_whats">Mensaje de Whats App</string>
+    <string name="f_pop_sos_playstore">Aplicación actualmente no instalada</string>
+    <string name="f_pop_sos_install">Instalar</string>
+    <string name="f_pop_sos_no">No</string>
+
+    <!-- Fragment Payment-->
+    <string name="payment">Pago</string>
+    <string name="payment_mode">Modo de pago</string>
+    <string name="payment_methods">Métodos de pago</string>
+    <string name="payment_method">Métodos de pago</string>
+    <string name="payment_info">Your payment information will be stored securely</string>
+    <string name="confie">Confirmar lugar de recogida</string>
+    <string name="available_payment_methods">Métodos de pago disponibles</string>
+    <string name="cash">Dinero</string>
+    <string name="wallet">Wallet</string>
+    <string name="card">Card</string>
+    <string name="available_cards">Available Cards</string>
+    <string name="youcan">Puedes editar tu ubicación de recogida arrastrando el mapa</string>
+    <string name="addnote">Agregar nota al conductor</string>
+    <string name="con">Confirmar y Solicitar</string>
+    <string name="forr">Para una fácil recogida, puede agregar una nota para el conductor</string>
+    <string name="pickup">nota de recogida</string>
+    <string name="delete_card">¿Está seguro de que desea eliminar</string>
+    <string name="engui">Para soporte/consulta</string>
+    <!--App update-->
+    <string name="version_up_message">Hay una nueva versión de la aplicación Pikap User disponible, esta versión ya no es compatible.</string>
+    <string name="version_up_title">Actualizar</string>
+    <string name="version_up_now">Actualizar ahora</string>
+    <string name="version_up_later">Más tarde</string>
+    <!--Wallet-->
+    <string name="balance_title">Balance total</string>
+    <string name="wallet_balance">Agregar dinero</string>
+    <string name="add_money_to">Por favor agregue una cantidad válida</string>
+    <string name="safe_secure">Es rápido seguro y amp; seguro</string>
+    <!--Fragment PendingDue-->
+
+    <string name="pending_due">pendiente debido</string>
+    <string name="due_title">Sin vencimiento pendiente disponible</string>
+    <string name="due_description">Sin vencimiento pendiente disponible</string>
+
+    <!-- Service detail-->
+    <string name="service_type_description">Disfrute del viaje sin complicaciones para llegar a su destino rápidamente. Espacio adicional para las piernas para su comodidad y wifi gratis. Capacidad para 3 personas</string>
+    <string name="route_change_description">La tarifa total puede cambiar debido a cualquier cambio de ruta o destino si su viaje demora más debido al tráfico u otros factoresLa tarifa total puede cambiar debido a cualquier cambio de ruta o destino si su viaje demora más debido al tráfico u otros factores</string>
+    <!--Fragment About-->
+    <string name="add_to_fav">Agregar a los favoritos</string>
+    <string name="add_to_faved">Favorito</string>
+    <string name="Add_tip">Agregar sugerencia</string>
+    <string name="Add_tip_desc">El 100% de las propinas van a los conductores.</string>
+    <string name="No_tip">Sin propina</string>
+    <!-- Alert-->
+
+    <string name="f_pop_web_terms">Condiciones de uso</string>
+    <string name="f_pop_web_privacy">Privacidad y política</string>
+    <string name="f_pop_web_faq">Preguntas más frecuentes</string>
+    <string name="cancelre">Ingrese el motivo de cancelación</string>
+
+    <!--Fragment Offers-->
+
+    <string name="offers">ofertas</string>
+
+    <string name="offers_empty">No se encontraron ofertas en los detalles</string>
+
+    <!--Activity AddCard-->
+
+    <string name="add_payments">Agregar tarjeta \n(Opcional)</string>
+    <string name="add_payment">Agregar pago</string>
+
+    <string name="enter_card_detail">Introduce los datos de tu tarjeta</string>
+    <string name="add">Agregar tarjeta</string>
+    <string name="enter_card_details">Datos de la tarjeta no válidos</string>
+    <string name="enter_Month">Mes no válido</string>
+
+    <!--Fragment History-->
+
+    <string name="past_trips">Viajes pasados</string>
+    <string name="upcoming_trips">Próximos viajes</string>
+
+    <!--Fragment Past Trip-->
+
+    <string-array name="select_duration">
+        <item>Hoy</item>
+        <item>últimos 7 días</item>
+        <item>últimos 30 días</item>
+    </string-array>
+
+    <!-- time periodi-->
+    <string-array name="time_period">
+        <item>Hoy</item>
+        <item>Semana</item>
+        <item>Mes</item>
+        <item>Año</item>
+        <item>Todo</item>
+    </string-array>
+
+    <string name="no_past_trip">No has hecho viajes</string>
+    <string name="no_past_trip_desc">Tan Pikap User como termine un viaje, todos sus detalles relevantes se encontrarán aquí</string>
+
+
+    <!--Fragment Up Coming Trip-->
+
+    <string name="no_upcoming_trip">No tienes viajes próximos</string>
+    <string name="no_upcoming_trip_desc">Tan Pikap User como reserve un viaje, todos sus detalles relevantes se encontrarán aquí</string>
+
+
+    <!--Fragment Emergency Contact-->
+
+    <string name="action_contact">Emergencia</string>
+    <string name="eclimit">Máximo puede agregar 5 contactos a su lista de emergencia</string>
+    <string name="emergencytxt">Se enviará un mensaje SOS, incluidas sus coordenadas GPS, a sus contactos de emergencia</string>
+
+    <string name="add_contact">Agregar contacto</string>
+    <string name="contact_title">Ningún contacto de emergencia agregado</string>
+    <string name="contact_desc">Agregue un contacto de emergencia</string>
+
+    <!--Fragment Settings-->
+
+    <string name="app_details">Detalles de la aplicación</string>
+    <string name="legal">Legal</string>
+    <string name="terms">Términos &amp; Condición</string>
+    <string name="policy">política de privacidad</string>
+    <string name="share_app">Compartir aplicación</string>
+    <string name="share_app_frd">Comparte la aplicación con un amigo</string>
+    <string name="action_logout">Cerrar sesión</string>
+    <string name="map_style">Estilo de mapa</string>
+    <string name="night_mode">Modo nocturno</string>
+    <string name="satellite_mode">Modo Satélite</string>
+    <string name="visit_our_site">Visite nuestro sitio web</string>
+    <string name="app_version">Versión</string>
+    <string name="call_support_center">Centro de soporte de llamadas</string>
+    <string name="mail_support_center">Centro de soporte de correo</string>
+    <string name="ride_with_app">¿Quieres conducir con &appName; ¿Conductor?</string>
+    <string name="get_driver_app">Obtener aplicación de conductor</string>
+    <string name="sorry_for_inconvinent">Disculpe las molestias, nuestros asistentes están ocupados en este momento.</string>
+    <string name="logout_alert">¿Estás seguro de que quieres cerrar sesión?</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="help">Ayuda</string>
+    <string name="version">&#169; 2024 Pikap User.Version </string>
+    <!--Driver Note-->
+
+    <string name="banned_txt">Cuenta desactivada. Por favor, póngase en contacto con el administrador.</string>
+
+    <string name="add_driver_note">Agregar nota para el conductor</string>
+    <!--Fragment FAQ-->
+    <string name="faq_title">Preguntas más frecuentes</string>
+    <string name="no_avaliable_service">servicio no disponible!, por favor verifique la ubicación seleccionada e intente nuevamente</string>
+
+
+    <!-- Fragment Support-->
+
+    <string name="submit">Entregar</string>
+    <string name="done">Hecho</string>
+    <string name="please_select">Seleccione</string>
+
+    <string name="driver_behaviour">Comportamiento del conductor</string>
+    <string name="driving_skills">Habilidades de conducción del conductor</string>
+    <string name="lost_property">Propiedad perdida</string>
+    <string name="trip_charges">Cargos de viaje</string>
+
+
+    <string name="driver_behaviourLbl">Las respuestas a su queja se enviarán a su dirección de correo electrónico.</string>
+
+    <string name="driving_skillLbl">Su queja será reconocida de inmediato.\n
+        Tomaremos las medidas disciplinarias más apropiadas en relación con su queja. Esto se basará en la información que nos proporcione y la información que recopilamos como parte de nuestra investigación.\n
+       Nos pondremos en contacto con usted si se requiere más información.</string>
+
+    <string name="lost_propertyLbl"><B>Perdiste algo en tu viaje, ¿cómo lo recuperas?</B>\n
+        Si olvidaste algo en este viaje, háznoslo saber.\n
+        Tenga en cuenta que solo los viajes realizados a través de &appName; la aplicación es rastreable.</string>
+
+    <string name="trip_chargeLbl"><B>Perdiste algo en tu viaje, ¿cómo lo recuperas?</B>\n
+        Si olvidaste algo en este viaje, háznoslo saber.\n
+        Tenga en cuenta que solo los viajes realizados a través de &appName; la aplicación es rastreable.</string>
+
+    <!--  Error Layout-->
+
+    <string name="no_notification">¿Esperando notificaciones?</string>
+    <string name="no_notification_desc">Le enviaremos una notificación si sucede algo nuevo.</string>
+
+    <string name="no_search_result">¡No hay resultados de búsqueda! </string>
+    <string name="no_search_result_desc">No se encontró ningún resultado en su búsqueda. Prueba la próxima vez</string>
+
+    <string name="no_corporate">Crear perfil corporativo</string>
+    <string name="no_corporate_desc">Cree este perfil para obtener los detalles de su viaje relacionado con el trabajo y la factura en su correo electrónico corporativo</string>
+
+
+    <string name="z">Sin internet</string>
+    <string name="no_internet_desc">El sistema está fuera de línea Verifique su conexión a Internet y vuelva a intentarlo</string>
+
+    <string name="no_loc_service">Habilite la ubicación</string>
+    <string name="no_loc_service_desc">El sistema está fuera de línea. Verifique la conexión de su ubicación y vuelva a intentarlo.</string>
+
+    <string name="tap_to_loc">Toque para activar la ubicación</string>
+    <string name="tap_to_network">Toque para conexión de red</string>
+    <!--offers -->
+    <string name="Usage_Count">Conteo de uso:</string>
+    <string name="Start">Comenzar :</string>
+    <string name="Expiry">Caducidad:</string>
+
+    <!--Map Fragment-->
+
+    <string name="where_to_go">¿Dónde ir?</string>
+    <string name="favorite_txt">Lugar favorito</string>
+    <string name="youcanaddmaximumof5contacts">puedes agregar un máximo de 5 contactos</string>
+
+    <!--Goggle Map-->
+    <string name="mapbox_access_token" translatable="false">MAPBOX_ACCESS_TOKEN</string>
+
+
+    <!--    <string name="google_map_api" translatable="false">AIzaSyBJllBMjdmO87p7yf8XHh08n57vW-iz2-A</string>-->
+
+    <!-- Dummy value-->
+
+    <string name="dummy_fare">$ 14.35</string>
+
+
+    <!--Activity History Detail-->
+    <string name="history">Historia</string>
+    <string name="comments">Comentarios</string>
+    <string name="cancel_ride">Cancelar Viaje</string>
+    <string name="cancel_ride_desc">¿Desea cancelar el viaje ?</string>
+    //¿Desea cancelar &service; ?
+    <string name="call_btn">Llamar</string>
+    <string name="view_invoice">Ver recibo</string>
+    <string name="booking_return">Reserva de devolución</string>
+    <string name="ok">De acuerdo</string>
+    <string name="booking_same">mismo viaje</string>
+    <string name="HelpSupport">Ayuda &amp; Apoyo</string>
+
+    <!--Country Code -->
+
+    <string name="search_hint">Buscar</string>
+    <string name="no_result_found">Resultados no encontrados</string>
+    <string name="select_country">Seleccione un condado</string>
+
+    <!--Fragment Personal Profile-->
+
+    <string name="personal_name">Nombre</string>
+    <string name="personal_change_pass">Cambiar la contraseña</string>
+    <string name="btn_back">Atrás</string>
+    <string name="btn_save">Ahorrar</string>
+    <string name="mobile_no">ingrese su número celular</string>
+    <string name="enter_mobile_no">Ingrese su numero celular</string>
+    <string name="get_otp">Obtener OTP</string>
+
+    <string name="email_id">Correo electrónico</string>
+
+    <!--Activity Profile-->
+    <string name="gal_txt">Elegir de la galería</string>
+    <string name="add_photo">¡Añadir foto!</string>
+    <string name="take_photo">Tomar foto</string>
+
+    <string name="fav_driver">Conductor favorito</string>
+    <!--Fragment Corporate Profile-->
+
+    <string name="corp_title">Perfil Corporativo de Pikap User</string>
+    <string name="corp_description">Elija este perfil cuando reserve \n viajes relacionados con el trabajo. Obtenga facturas y \n informes de gastos en su correo electrónico oficial.</string>
+
+    <!--Fragment Change Password-->
+
+    <string name="f_change_pass">Cambiar la contraseñ</string>
+    <string name="f_current_password">Contraseña actual</string>
+    <string name="f_password">Contraseña</string>
+    <string name="f_confirm_password">confirmar Contraseña</string>
+    <string name="f_save">Ahorrar</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!--Change Password-->
+
+    <string name="change_password_title">Cambiar la contraseña</string>
+    <string name="current_password">Contraseña actual</string>
+    <string name="new_password">Nueva contraseña</string>
+
+
+    <string name="confirm_pwd">confirmar Contraseña</string>
+    <string name="please_enter_current_pass">Por favor ingrese la contraseña actual</string>
+    <string name="please_enter_new_pass">Por favor ingrese una nueva contraseña</string>
+    <string name="please_enter_confirm_pass">Por favor ingrese la contraseña de confirmación</string>
+    <string name="different_passwords">La contraseña no coincide</string>
+    <string name="commision">Cargo por servicio</string>
+    <string name="request_cancel">Has cancelado el viaje con éxito</string>
+    <string name="cancel">Cancelar</string>
+    <!--Volley error-->
+    <string name="error_network_timeout">Internet lento. Pide tiempo fuera</string>
+    <string name="error_no_network">Conéctate a tu Internet</string>
+    <string name="error_auth_failure">Solicitar falla de autenticación</string>
+    <string name="error_server_connection">No es posible conectar con el servidor. revisa tu internet</string>
+    <string name="error_network">Error de red</string>
+    <string name="error_parse">Solicitar error de análisis</string>
+
+    <!--alert-->
+    <string name="alert_logout_title">Cerrar sesión</string>
+    <string name="alert_logout_msg">Son</string>
+
+    <string name="alert_corporate_title">Paseo Corporativo</string>
+    <string name="alert_corporate_msg">¿Estás seguro de querer viajar con una cuenta corporativa?</string>
+
+    <!--sign in-->
+    <string name="welcome_to_unico">Bienvenido a</string>
+    <string name="unico">Pikap User</string>
+    <string name="get_started">¡Empecemos!</string>
+    <string name="forget_pwd"> Contraseña olvidada</string>
+    <string name="verify_password">Verificar contraseña</string>
+    <string name="verify_code"> Código de verificación</string>
+    <string name="email">Correo electrónico</string>
+    <!--<string name="Signin"> </string>-->
+
+
+    <string name="status">Estado del viaje</string>
+    <string name="distance"> Distancia</string>
+    <string name="service_name">Nombre del Servicio</string>
+    <string name="created_time">Tiempo de reserva</string>
+    <string name="finished_time">Hora de inicio del viaje</string>
+    <string name="are_you_sure">¿Seguro que quieres eliminar?</string>
+    <string name="add_money">Add MoneyAgregar dinero</string>
+    <string name="add_money_using">Agregar dinero usando</string>
+
+    <!--Coupon Activity-->
+    <string name="not_vaild_coupon">El cupón no es válido o puede haber caducado</string>
+    <string name="coupon_added">Cupón aplicado con éxito</string>
+    <string name="add_coupon_txt">Agregar cupón</string>
+    <string name="apply_coupon_txt">Aplicar cupón</string>
+    <string name="apply">Aplicar</string>
+    <string name="added_coupon">Cupón aplicado por usted</string>
+    <string name="already_in_use_coupon">Cupón ya utilizado por ti</string>
+    <string name="expired_coupon">Lo sentimos, el cupón ha caducado</string>
+    <string name="expire_date">Fecha de caducidad</string>
+    <string name="off">APAGADO</string>
+    <string name="the_applied_coupon">El código de cupón aplicado es</string>
+    <string name="valid_until">Válido hasta</string>
+    <string name="enter_the_code">Introduce el código de cupón</string>
+
+
+    <!--demo-->
+
+    <string name="update_success">Perfil actualizado.</string>
+    <string name="signup_mobile_no">Ingrese el número de móvil</string>
+
+
+    <!--Change Password Validation Error-->
+
+    <string name="current_password_error">Campo de contraseña actual vacío</string>
+    <string name="change_password_error">Cambiar campo de contraseña vacío</string>
+    <string name="confirm_password_error">Confirmar campo de contraseña vacío</string>
+
+
+    <!--Fragment Book Later Error-->
+
+    <string name="date_empty">Selecciona la fecha de tu viaje</string>
+    <string name="time_empty">Seleccione su tiempo de viaje</string>
+    <string name="enter_time">Introducir tiempo</string>
+    <string name="enter_date">Introducir fecha</string>
+    <string name="edit_ride">Editar</string>
+    <string name="sign_up_here"><u>Regístrese aquí</u></string>
+    <string name="driver_wallet">Billetera de pasajero</string>
+    <string name="your_earnings">Tus ganancias</string>
+    <string name="cashout">retiro</string>
+    <string name="recharge">Recargar</string>
+    <string name="re_history">Historial de recarga</string>
+    <string name="Trips">Tus Viajes</string>
+    <string name="home_name" translatable="false">Hogar</string>
+    <string name="office_name" translatable="false">Oficina</string>
+
+    <string name="Enter_your_card">Por favor elige tu tarjeta</string>
+    <string name="Select_your_card">Por favor seleccione su tarjeta</string>
+
+    <string name="Trips_amount">Cantidad de viajes</string>
+    <string name="no_internet">Sin internet</string>
+    <string name="no_address">No hay dirección disponible</string>
+    <string name="title_activity_main2">MainActivity</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="previous">Previous</string>
+
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+
+    <string name="bt_form_hint_card_number">Número de tarjeta</string>
+    <string name="bt_form_hint_expiration">Fecha de caducidad</string>
+    <string name="bt_form_hint_cvv">@string/bt_cvv</string>
+    <string name="bt_form_hint_cardholder_name">Nombre del titular de la tarjeta</string>
+    <string name="bt_form_hint_postal_code">Código Postal</string>
+    <string name="bt_form_hint_country_code">Código de país</string>
+    <string name="bt_form_hint_mobile_number">Número de teléfono móvil</string>
+
+    <string name="bt_cvv">CVV</string>
+    <string name="bt_cvc">CVC</string>
+    <string name="bt_cid">CID</string>
+    <string name="bt_cvn">CVN</string>
+
+    <string name="bt_mm">MM / YY</string>
+    <string name="bt_yy">YY</string>
+
+    <string name="bt_month">Mes</string>
+    <string name="bt_year">Año</string>
+
+    <string name="bt_card_number_required">Se requiere el número de tarjeta</string>
+    <string name="bt_card_number_invalid">El número de tarjeta no es válido</string>
+    <string name="bt_cvv_required">%s is required</string>
+    <string name="bt_cvv_invalid">%s is invalid</string>
+    <string name="bt_expiration_required">Se requiere fecha de vencimiento</string>
+    <string name="bt_expiration_invalid">La fecha de vencimiento no es válida</string>
+    <string name="bt_cardholder_name_required">El nombre del titular de la tarjeta es obligatorio</string>
+    <string name="bt_postal_code_required">Se requiere código postal</string>
+    <string name="bt_country_code_required">Se requiere el código de país</string>
+    <string name="bt_mobile_number_required">Se requiere número de móvil</string>
+
+    <string name="bt_save_card_checkbox_name">Save card</string>
+
+    <string name="reject_despatcher">Su viaje ha sido cancelado por el despachador. Intenta más tarde</string>
+    <string name="tip" tools:ignore="ExtraTranslation">Consejos</string>
+
+
+    <string name="cancel_driver">Su viaje ha sido rechazado por los conductores. Intenta más tarde</string>
+    <string name="you_cancel_ride">Ha cancelado su viaje</string>
+
+    <string name="reject_driver">Su viaje ha sido rechazado por los conductores. Intenta más tarde</string>
+    <string name="no_drivers">No se encontraron controladores</string>
+    <string name="cancel_ridee">Su viaje ha sido cancelado por el conductor</string>
+
+    <string name="ref_heading">¡Invita a tus amigos y obtén ofertas más emocionantes!</string>
+    <string name="ref_desc_one">Comparta el código a continuación o pídales que lo ingresen después de registrarse. Su cupón aparecerá después de su primer viaje.</string>
+    <string name="ref_desc_two">o sus amigos para recibir su cupón, asegúrese de que usen su referencia antes de su primer viaje dentro de los 10 días posteriores a la inscripción</string>
+    <string name="copy">copiado</string>
+    <string name="ref_earn">Referir &amp; ganar</string>
+    <string name="ref_invite_friends">Invitar a amigos</string>
+    <string name="ref_copy_code">Copiar código</string>
+    <string name="ref_code">Código de referencia si lo hay</string>
+    <string name="share_error">Compartir aplicaciones no encontradas!</string>
+    <string name="drive_with_aruride">Tu Mejor opción en Transporte</string>
+    <string name="otp_txt">Verificar con OTP</string>
+    <string name="pickup_note">Notas de recogida</string>
+    <string name="driver_note">Agregue notas de recogida</string>
+
+    <string name="congratulation">Felicitaciones</string>
+    <string name="call_team">Todos los conductores están ocupados ahora, intente nuevamente más tarde</string>
+    <string name="DATE">Fecha</string>
+    <string name="top_up">Valor de recarga</string>
+    <string name="mode">Modo</string>
+    <string name="no_rides_today">No tienes historial de recarga</string>
+    <string name="new_user">¿Nuevo en Pikap User?</string>
+    <string name="go_back">Regresa</string>
+    <string name="not_corporate">No es un usuario de una cuenta corporativa. Inicie sesión en su cuenta corporativa para tomar Corporate Ride</string>
+    <string name="Contact">Llamar</string>
+    <string name="Cancel">Cancelar</string>
+    <string name="Support">Soporte</string>
+    <string name="Invoice_Details">Detalles de la factura</string>
+    <string name="dropoff">dejar</string>
+
+</resources>
+

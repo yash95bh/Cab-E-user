@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        android:elevation="@dimen/_10sdp"
+        android:gravity="center"
+        android:background="@color/theme_primary"
+        android:orientation="horizontal">
+
+
+
+        <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+            android:text="@string/addition_info"
+            style="@style/NTTitleTextAppearance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            />
+
+        <ImageView
+            android:id="@+id/appr_btn_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentRight="true"
+            android:layout_marginRight="@dimen/_5sdp"
+            android:src="@drawable/exit_icon" />
+
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/general"
+                style="@style/NTSmallTextAppearance"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTCheckbox
+                android:id="@+id/chk_pet"
+                android:text="@string/travel_with_pet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                style="@style/MyCheckBoxsmallTextAppearance"
+                android:drawableRight="@drawable/cust_check_box"
+                android:drawablePadding="@dimen/_10sdp"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTCheckbox
+                android:id="@+id/chk_station_wagon"
+                android:text="@string/station_wagon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                style="@style/MyCheckBoxsmallTextAppearance"
+                android:drawableRight="@drawable/cust_check_box"
+                android:drawablePadding="@dimen/_10sdp"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTCheckbox
+                android:id="@+id/chk_handicap"
+                android:text="@string/handicap_access"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                style="@style/MyCheckBoxsmallTextAppearance"
+                android:drawableRight="@drawable/cust_check_box"
+                android:drawablePadding="@dimen/_10sdp"/>
+
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_1sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@color/colorDivider"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:text="@string/family"
+                style="@style/NTSmallTextAppearance"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTCheckbox
+                android:text="@string/booster_seat"
+                android:id="@+id/chk_booster_seat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                style="@style/MyCheckBoxsmallTextAppearance"
+                android:drawableRight="@drawable/cust_check_box"
+                android:drawablePadding="@dimen/_10sdp"/>
+
+
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/booster_seat_desc"
+                android:layout_marginLeft="@dimen/_5sdp"
+                style="@style/NTHintTextAppearance"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTCheckbox
+                android:id="@+id/chk_child_seat"
+                android:text="@string/rear_facing_child_seat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                style="@style/MyCheckBoxsmallTextAppearance"
+                android:drawableRight="@drawable/cust_check_box"
+                android:drawablePadding="@dimen/_10sdp"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTCheckbox
+                android:id="@+id/chk_ladies_only"
+                android:text="@string/ladies_only_ride"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                style="@style/MyCheckBoxsmallTextAppearance"
+                android:drawableRight="@drawable/cust_check_box"
+                android:drawablePadding="@dimen/_10sdp"/>
+
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_1sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@color/colorDivider"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTCheckbox
+                android:id="@+id/chk_fixedRate"
+                android:text="@string/fixed_rate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                style="@style/MyCheckBoxsmallTextAppearance"
+                android:drawableRight="@drawable/cust_check_box"
+                android:checked="true"
+                android:enabled="false"
+                android:drawablePadding="@dimen/_10sdp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_1sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@color/colorDivider"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:text="@string/promo_code"
+                style="@style/NTSmallTextAppearance"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTCheckbox
+                android:id="@+id/chk_select_promoCode"
+                android:hint="@string/get_promo_code"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                style="@style/MyCheckBoxsmallTextAppearance"
+                android:drawableRight="@drawable/cust_check_box"
+                android:drawablePadding="@dimen/_10sdp"/>
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_1sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@color/colorDivider"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:text="@string/driver_message"
+                style="@style/NTSmallTextAppearance"/>
+
+            <com.eviort.cabeuser.NTCustomView.NTEditText
+                android:layout_width="match_parent"
+                android:id="@+id/txt_message"
+                android:layout_height="wrap_content"
+                android:minLines="4"
+                android:maxLines="4"
+                android:gravity="left|top"
+                android:layout_marginBottom="@dimen/_5sdp"
+                android:hint="@string/driver_message_desc"
+                android:background="@drawable/selector_row"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:layout_marginLeft="@dimen/_5sdp"
+                android:layout_marginRight="@dimen/_5sdp"
+                style="@style/NTRegularTextAppearance"
+                android:scrollbars="vertical"/>
+
+
+            <com.eviort.cabeuser.NTCustomView.NTButton
+                android:id="@+id/btn_extra_save"
+                android:layout_gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/NTButtonStylePrimary"
+                android:text="Save"
+                android:layout_margin="@dimen/_10sdp"/>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+
+</LinearLayout>

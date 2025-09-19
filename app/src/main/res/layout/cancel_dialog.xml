@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/activity_edit_profile"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center|top"
+    android:orientation="vertical">
+
+    <com.eviort.cabeuser.NTCustomView.NTEditText
+        android:id="@+id/reason_etxt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_5sdp"
+        android:background="@color/white"
+        android:gravity="start"
+        android:hint="@string/trip_cancel_reason"
+        android:lines="3"
+        android:padding="@dimen/_5sdp"
+        android:textSize="@dimen/_11sdp" />
+
+    <com.eviort.cabeuser.NTCustomView.NTButton
+        android:id="@+id/submit_btn"
+        style="@style/NTButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_5sdp"
+        android:text="@string/submit"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>

@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+
+    android:background="@color/white"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:layout_height="wrap_content">
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:padding="@dimen/_10sdp"
+            android:elevation="@dimen/_100sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:layout_marginLeft="@dimen/_13sdp"
+            android:layout_marginBottom="@dimen/_10sdp"
+            app:cardCornerRadius="@dimen/_5sdp"
+            app:cardElevation="@dimen/_5sdp"
+            app:cardUseCompatPadding="true"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/frg_wallet_backArrow"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:padding="@dimen/_5sdp"
+                app:srcCompat="@drawable/ic_baseline_arrow_back_24" />
+
+        </androidx.cardview.widget.CardView>
+        <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+            android:layout_width="match_parent"
+            android:text="@string/wallet"
+            android:textSize="@dimen/_20ssp"
+            android:gravity="start|center"
+            style="@style/NTExtraLargeTextAppearance"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:layout_marginBottom="@dimen/_15sdp"
+            android:layout_height="match_parent">
+
+        </com.eviort.cabeuser.NTCustomView.NTBoldTextView>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/ll_balance"
+        android:orientation="vertical"
+        android:layout_marginLeft="@dimen/_20sdp"
+        android:layout_marginRight="@dimen/_20sdp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+         <ImageView
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_width="@dimen/_100sdp"
+            android:layout_height="@dimen/_100sdp"
+            android:layout_weight="2"
+             android:layout_gravity="center"
+            android:src="@drawable/ic_walletx"
+            />
+
+
+        <com.eviort.cabeuser.NTCustomView.NTTextView
+            android:layout_width="wrap_content"
+            android:id="@+id/balance_title"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:text="@string/balance_title"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_20ssp" />
+
+        <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+            android:id="@+id/balance_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:text="$0"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_20ssp" />
+    </LinearLayout>
+        <RelativeLayout
+            android:background="@color/white"
+            android:padding="@dimen/_5sdp"
+           android:layout_marginLeft="@dimen/_20sdp"
+            android:layout_marginRight="@dimen/_20sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+
+           >
+
+<RelativeLayout
+    android:id="@+id/rl_wallet"
+    android:layout_width="match_parent"
+
+    android:layout_height="wrap_content">
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:layout_width="wrap_content"
+                android:id="@+id/wallet_title"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+                android:text="@string/wallet_balance"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_14sdp" />
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:id="@+id/safe_secure"
+                android:layout_below="@id/wallet_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="10dp"
+               android:text="@string/safe_secure"
+                android:textColor="@color/colorGreyDark"
+                android:textSize="@dimen/_12sdp" />
+
+
+</RelativeLayout>
+
+        <LinearLayout
+            android:layout_below="@+id/rl_wallet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+          android:layout_marginBottom="@dimen/_50sdp"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical"
+          >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:weightSum="2"
+            android:orientation="horizontal">
+
+            <com.eviort.cabeuser.NTCustomView.NTEditText
+                android:id="@+id/money_et"
+                android:layout_weight="0.3"
+                android:layout_width="@dimen/_50sdp"
+                android:layout_height="wrap_content"
+                android:hint="$ 0"
+                android:layout_gravity="center"
+                android:maxLength="6"
+                android:gravity="start"
+                android:inputType="numberDecimal"
+                android:textSize="@dimen/_22sdp" />
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+
+               android:layout_weight="1.7"
+                android:orientation="horizontal">
+
+                <com.eviort.cabeuser.NTCustomView.NTButton
+                    android:id="@+id/bt_money_one"
+                    android:text="599"
+                    android:layout_weight="0.56"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:background="@drawable/border_stroke_gray"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:textColor="@color/colorPrimaryDark"/>
+
+
+                <com.eviort.cabeuser.NTCustomView.NTButton
+                    android:id="@+id/bt_money_two"
+                    android:text="999"
+                    android:layout_weight="0.56"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:background="@drawable/border_stroke_gray"
+                    android:layout_marginRight="@dimen/_10sdp"
+                    android:textColor="@color/colorPrimaryDark"/>
+
+
+                <com.eviort.cabeuser.NTCustomView.NTButton
+                    android:id="@+id/bt_money_three"
+                    android:text="1999"
+                    android:layout_weight="0.56"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:background="@drawable/border_stroke_gray"
+                    android:textColor="@color/colorPrimaryDark"/>
+            </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+            <com.eviort.cabeuser.NTCustomView.NTButton
+                android:id="@+id/add_fund_button"
+                style="@style/NTButtonStylePrimaryBlack"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_gravity="bottom"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:text="@string/add_money"
+                android:textColor="@color/text_color_white"
+                android:textSize="@dimen/_17sdp"
+                android:visibility="visible" />
+        </RelativeLayout>
+</LinearLayout>

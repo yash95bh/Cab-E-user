@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_add_card"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_view"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    tools:context=".NTActivity.ActivityAddCard">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/btn_signup_close"
+                    android:layout_width="@dimen/_25sdp"
+                    android:layout_height="@dimen/_25sdp"
+                    android:padding="@dimen/_5sdp"
+                    app:srcCompat="@drawable/ic_close" />
+
+                <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                    style="@style/NTExtraLargeTextAppearance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_2sdp"
+                    android:gravity="start|center"
+                    android:text="@string/add_payments"
+                    android:textSize="@dimen/_20ssp"/>
+
+                <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                    android:id="@+id/btn_skip"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/skip"
+                    android:textAllCaps="false"
+                    android:layout_marginEnd="@dimen/_15sdp"
+                    android:textAlignment="textEnd"
+                    android:textSize="@dimen/_15sdp" />
+
+            </LinearLayout>
+
+            <com.eviort.cabeuser.NTCustomView.NTBoldTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_25sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginRight="@dimen/_20sdp"
+                android:layout_toRightOf="@id/btn_close"
+                android:gravity="center_vertical"
+                android:text="@string/enter_card_detail"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_14sdp" />
+
+            <com.eviort.cabeuser.view.CardForm
+                android:id="@+id/card_form"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginRight="@dimen/_20sdp"
+                android:theme="@style/NavigationDrawerStyle" />
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_25sdp"
+                android:layout_marginTop="@dimen/_15sdp"
+                android:layout_marginRight="@dimen/_20sdp"
+                android:layout_toRightOf="@id/btn_close"
+                android:gravity="center_vertical"
+                android:text="@string/payment_method"
+                android:textColor="@color/black"
+                android:textSize="@dimen/_14sdp" />
+
+            <com.eviort.cabeuser.view.SupportedCardTypesView
+                android:id="@+id/supported_card_types"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:gravity="center" />
+
+            <com.eviort.cabeuser.NTCustomView.NTTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_25sdp"
+                android:layout_marginTop="@dimen/_25sdp"
+                android:layout_marginRight="@dimen/_12sdp"
+                android:layout_toRightOf="@id/btn_close"
+                android:drawableLeft="@drawable/ic_baseline_lock_24"
+                android:text="@string/payment_info"
+                android:textColor="@color/text_color_hint"
+                android:textSize="@dimen/_10sdp"
+                android:textStyle="italic" />
+
+            <com.eviort.cabeuser.NTCustomView.NTButton
+                android:id="@+id/btn_SignUp"
+                style="@style/NTButtonStylePrimaryBlack"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:layout_marginTop="@dimen/_30sdp"
+                android:layout_marginRight="@dimen/_20sdp"
+                android:text="@string/add"
+                android:textAllCaps="false"
+                android:textSize="@dimen/_17sdp" />
+
+        </LinearLayout>
+    </ScrollView>
+    <!--<ScrollView-->
+    <!--android:visibility="gone"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="match_parent">-->
+    <!--<LinearLayout-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:layout_marginLeft="10dp"-->
+    <!--android:layout_marginTop="30dp"-->
+    <!--android:orientation="vertical">-->
+    <!--<TextView-->
+    <!--android:text="@string/card_number"-->
+    <!--android:textColor="@android:color/black"-->
+    <!--android:textSize="16sp"-->
+    <!--android:padding="10dp"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--/>-->
+    <!--<LinearLayout-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:layout_marginRight="20dp"-->
+    <!--android:orientation="horizontal">-->
+    <!--<ImageView-->
+    <!--android:src="@drawable/credit_card"-->
+    <!--android:layout_width="50dp"-->
+    <!--android:layout_height="30dp"-->
+    <!--android:padding="5dp"/>-->
+    <!--<EditText-->
+    <!--android:id="@+id/cardNumber"-->
+    <!--android:inputType="number"-->
+    <!--android:hint="@string/sample_card_no"-->
+    <!--android:textSize="14sp"-->
+    <!--android:layout_gravity="center_vertical"-->
+    <!--android:textColor="@android:color/black"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:padding="5dp"/>-->
+    <!--</LinearLayout>-->
+
+    <!--<LinearLayout-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:layout_marginRight="20dp"-->
+    <!--android:layout_marginTop="10dp"-->
+    <!--android:orientation="horizontal">-->
+    <!--<LinearLayout-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:layout_weight="1"-->
+    <!--android:layout_margin="10dp"-->
+    <!--android:orientation="horizontal">-->
+    <!--<EditText-->
+    <!--android:id="@+id/monthAndyear"-->
+    <!--android:hint="@string/month_and_year"-->
+    <!--android:inputType="number"-->
+    <!--android:textSize="14sp"-->
+    <!--android:layout_gravity="center_vertical"-->
+    <!--android:textColor="@android:color/black"-->
+    <!--android:layout_width="100dp"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:padding="5dp"/>-->
+    <!--<ImageView-->
+    <!--android:id="@+id/help_month_and_year"-->
+    <!--app:srcCompat="@drawable/information_outline"-->
+    <!--android:layout_width="50dp"-->
+    <!--android:layout_height="30dp"-->
+    <!--android:padding="5dp"/>-->
+    <!--</LinearLayout>-->
+    <!--<LinearLayout-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:layout_weight="1"-->
+    <!--android:layout_margin="10dp"-->
+    <!--android:orientation="horizontal">-->
+
+    <!--<EditText-->
+    <!--android:id="@+id/cvv"-->
+    <!--android:hint="@string/cvv"-->
+    <!--android:textSize="14sp"-->
+    <!--android:layout_gravity="center_vertical"-->
+    <!--android:textColor="@android:color/black"-->
+    <!--android:layout_width="100dp"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:padding="5dp"/>-->
+
+    <!--<ImageView-->
+    <!--android:id="@+id/help_cvv"-->
+    <!--app:srcCompat="@drawable/information_outline"-->
+    <!--android:layout_width="50dp"-->
+    <!--android:layout_height="30dp"-->
+    <!--android:padding="5dp"/>-->
+    <!--</LinearLayout>-->
+
+    <!--</LinearLayout>-->
+
+    <!--<Button-->
+    <!--android:text="@string/add"-->
+    <!--android:textColor="@android:color/white"-->
+    <!--android:background="@android:color/black"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="match_parent"-->
+    <!--android:layout_marginTop="10dp"-->
+    <!--android:layout_marginLeft="10dp"-->
+    <!--android:layout_marginRight="30dp"/>-->
+
+    <!--</LinearLayout>-->
+    <!--</ScrollView>-->
+
+</LinearLayout>
